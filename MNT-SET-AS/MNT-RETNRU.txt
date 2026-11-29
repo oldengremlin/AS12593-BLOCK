@@ -337,6 +337,7 @@ members:        AS218240:AS-TATNET
 members:        AS218884:AS-DSTEP-NET
 members:        AS29426:AS-CONNECTO
 members:        AS34492:AS-MEDIALIFE
+members:        AS39578:AS-ALL
 members:        AS42291:AS-ISTRANET
 members:        AS47122:AS-CYBERFIRST
 members:        AS47502:AS-OPTIMATELECOM-NET
@@ -377,7 +378,6 @@ members:        AS39033
 members:        AS39092
 members:        AS39317
 members:        AS39577
-members:        AS39578
 members:        AS39631
 members:        AS39684
 members:        AS39688
@@ -568,6 +568,7 @@ members:        AS215455
 members:        AS216365
 members:        AS218256
 members:        AS218738
+members:        AS219095
 members:        AS219120
 members:        AS219516
 members:        AS273045
@@ -576,7 +577,7 @@ tech-c:         DUMY-RIPE
 mnt-by:         MNT-RETNRU
 notify:         mntrdb@retn.ru
 created:        2024-07-26T16:18:00Z
-last-modified:  2026-11-25T19:59:12Z
+last-modified:  2026-11-27T19:59:13Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -840,12 +841,13 @@ members:        AS212136
 members:        AS212165
 members:        AS215455
 members:        AS216365
+members:        AS219095
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 mnt-by:         MNT-RETNRU
 notify:         mntrdb@retn.ru
 created:        2024-07-26T16:19:58Z
-last-modified:  2026-11-10T19:59:13Z
+last-modified:  2026-11-27T19:59:13Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -1724,7 +1726,7 @@ import:         from  AS39337 action pref=100; accept   AS-CORPSOFT
 export:         to    AS39337                  announce ANY
 import:         from  AS39577 action pref=100; accept   AS39577
 export:         to    AS39577                  announce ANY
-import:         from  AS39578 action pref=100; accept   AS39578
+import:         from  AS39578 action pref=100; accept   AS39578:AS-ALL
 export:         to    AS39578                  announce ANY
 import:         from  AS39612 action pref=100; accept   AS-TEVIA
 export:         to    AS39612                  announce ANY
@@ -2556,6 +2558,8 @@ import:         from AS218738 action pref=100; accept   AS218738
 export:         to   AS218738                  announce ANY
 import:         from AS218884 action pref=100; accept   AS218884:AS-DSTEP-NET
 export:         to   AS218884                  announce ANY
+import:         from AS219095 action pref=100; accept   AS219095
+export:         to   AS219095                  announce ANY
 import:         from AS219120 action pref=100; accept   AS219120
 export:         to   AS219120                  announce ANY
 import:         from AS219516 action pref=100; accept   AS219516
@@ -3143,6 +3147,8 @@ mp-import:      afi ipv6.unicast from AS218240 action pref=100; accept   AS21824
 mp-export:      afi ipv6.unicast to   AS218240                  announce ANY
 mp-import:      afi ipv6.unicast from AS218884 action pref=100; accept   AS218884:AS-DSTEP-NET
 mp-export:      afi ipv6.unicast to   AS218884                  announce ANY
+mp-import:      afi ipv6.unicast from AS219095 action pref=100; accept   AS219095
+mp-export:      afi ipv6.unicast to   AS219095                  announce ANY
 remarks:
 remarks:        ---------------------------------------------------------------
 remarks:        ***************** RETNRU bgp confederation ********************
@@ -3169,7 +3175,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-RETNRU
 notify:         mntrdb@retn.ru
 created:        2022-10-25T12:28:34Z
-last-modified:  2026-11-25T19:59:13Z
+last-modified:  2026-11-27T19:59:13Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
