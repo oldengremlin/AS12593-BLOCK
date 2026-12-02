@@ -469,6 +469,7 @@ members:        AS-WBT
 remarks:
 remarks:        Moscow and other regs Nets
 remarks:
+members:        AS59840
 members:        AS-TESNET
 members:        AS-RTCLOUD-4
 members:        AS214052
@@ -1735,7 +1736,7 @@ tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         AS3216-MNT
 created:        2009-09-08T09:31:23Z
-last-modified:  2026-11-27T08:45:38Z
+last-modified:  2026-11-30T09:06:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -5526,6 +5527,8 @@ remarks:
 remarks:
 remarks:        Full-transit customers
 remarks:        ++
+import:         from AS59840 action pref=100; accept AS59840
+export:         to AS59840 announce ANY
 import:         from AS9122 action pref=100; accept AS-TESNET
 export:         to AS9122 announce ANY
 import:         from AS60878 action pref=100; accept AS60878:AS-RTCLOUD-4TH
@@ -9840,7 +9843,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-11-27T08:44:29Z
+last-modified:  2026-11-30T09:05:21Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

@@ -3459,6 +3459,7 @@ remarks:        197145 - 64731
 remarks:        211134 - 64732
 remarks:        218023 - 64733
 remarks:        202999 - 64734
+remarks:        219095 - 64735
 remarks:
 remarks:
 remarks:        -- Uplinks(technical usage)
@@ -4572,7 +4573,7 @@ import:         from AS9009    accept   AS-GBXS
 export:         to   AS9009    announce AS-DATAIX
 import:         from AS49814   accept   AS-TOMGATE
 export:         to   AS49814   announce AS-DATAIX
-import:         from AS39578   accept   AS39578
+import:         from AS39578   accept   AS39578:AS-ALL
 export:         to   AS39578   announce AS-DATAIX
 import:         from AS207994  accept   AS207994:AS-BCC-NET
 export:         to   AS207994  announce AS-DATAIX
@@ -5118,6 +5119,10 @@ import:         from AS218023  accept   AS218023:AS-NETAURA
 export:         to   AS218023  announce AS-DATAIX
 import:         from AS8529    accept   AS8529:AS-ZOI
 export:         to   AS8529    announce AS-DATAIX
+import:         from AS202999  accept   AS202999:AS-EXPORT
+export:         to   AS202999  announce AS-DATAIX
+import:         from AS219095  accept   AS219095
+export:         to   AS219095  announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS54994   accept   AS54994:AS-ALL
 mp-export:      afi ipv6.unicast to   AS54994   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS62014   accept   AS62014
@@ -6240,7 +6245,7 @@ mp-import:      afi ipv6.unicast from AS9009    accept   AS-GBXS6
 mp-export:      afi ipv6.unicast to   AS9009    announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS49814   accept   AS-TOMGATE
 mp-export:      afi ipv6.unicast to   AS49814   announce AS-DATAIX
-mp-import:      afi ipv6.unicast from AS39578   accept   AS39578
+mp-import:      afi ipv6.unicast from AS39578   accept   AS39578:AS-ALL
 mp-export:      afi ipv6.unicast to   AS39578   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS207994  accept   AS207994:AS-BCC-NET
 mp-export:      afi ipv6.unicast to   AS207994  announce AS-DATAIX
@@ -6794,6 +6799,10 @@ mp-import:      afi ipv6.unicast from AS218023  accept   AS218023:AS-NETAURA
 mp-export:      afi ipv6.unicast to   AS218023  announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS8529    accept   AS8529:AS-ZOI
 mp-export:      afi ipv6.unicast to   AS8529    announce AS-DATAIX
+mp-import:      afi ipv6.unicast from AS202999  accept   AS202999:AS-EXPORT
+mp-export:      afi ipv6.unicast to   AS202999  announce AS-DATAIX
+mp-import:      afi ipv6.unicast from AS219095  accept   AS219095
+mp-export:      afi ipv6.unicast to   AS219095  announce AS-DATAIX
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 status:         ASSIGNED
@@ -6801,7 +6810,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PEERING-MNT
 mnt-by:         mnt-ag-globalnet-1
 created:        2010-04-29T11:00:51Z
-last-modified:  2026-11-27T14:01:51Z
+last-modified:  2026-11-30T14:02:13Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

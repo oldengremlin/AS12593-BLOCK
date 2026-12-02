@@ -95,10 +95,6 @@ export:         to AS60764 announce AS-VKONTAKTE
 import:         from AS60764 accept AS-TKTEL
 export:         to AS15672 announce AS-VKONTAKTE
 import:         from AS15672 accept AS-TZTELECOM
-export:         to AS15169 announce AS-VKONTAKTE
-import:         from AS15169 accept AS-GOOGLE
-mp-export:      afi ipv6.unicast to AS15169 announce AS-VKONTAKTE;
-mp-import:      afi ipv6.unicast from AS15169 accept AS-GOOGLE;
 export:         to AS35032 announce AS-VKONTAKTE
 import:         from AS35032 accept AS-TAHION
 export:         to AS56407 announce AS-VKONTAKTE
@@ -265,10 +261,6 @@ export:         to AS29076 announce AS-VKONTAKTE
 import:         from AS29076 accept AS-CITYTELECOM AND NOT AS-CLOUD-IX-M
 mp-export:      afi ipv6.unicast to AS29076 announce AS-VKONTAKTE;
 mp-import:      afi ipv6.unicast from AS29076 accept AS-CITYTELECOM;
-export:         to AS15169 announce AS-VKONTAKTE
-import:         from AS15169 accept AS-GOOGLE
-mp-export:      afi ipv6.unicast to AS15169 announce AS-VKONTAKTE;
-mp-import:      afi ipv6.unicast from AS15169 accept AS-GOOGLE;
 export:         to AS25478 announce AS-VKONTAKTE
 import:         from AS25478 accept AS-IHOME
 mp-export:      afi ipv6.unicast to AS25478 announce AS-VKONTAKTE;
@@ -373,7 +365,6 @@ remarks:        PeerID:NNN is:
 remarks:
 remarks:        102 Rostelecom (AS12389)
 remarks:        105 ReTN (AS57304)
-remarks:        107 Google (AS15169)
 remarks:        108 Rostelecom (AS42610)
 remarks:        109 Fiord (AS28917)
 remarks:        110 Megafon (AS31133,AS31195)
@@ -493,7 +484,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         VKCOMPANY-MNT
 created:        2008-07-03T14:45:56Z
-last-modified:  2026-11-27T10:23:56Z
+last-modified:  2026-11-30T12:41:40Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

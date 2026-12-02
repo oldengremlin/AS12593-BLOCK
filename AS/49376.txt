@@ -1,12 +1,10 @@
 aut-num:        AS49376
 as-name:        BELKA-TELECOM-AS
 org:            ORG-BL382-RIPE
+import:         from AS3216 accept ANY
+export:         to AS3216 announce AS49376
 import:         from AS24811 accept {0.0.0.0/0} AND NOT ANY
 export:         to AS24811 announce AS49376
-import:         from AS50400 accept ANY
-export:         to AS50400 announce AS49376
-import:         from AS202683 action pref=900; accept ANY
-export:         to AS202683 announce AS49376
 import:         from AS31133 accept ANY
 export:         to AS31133 announce AS49376
 admin-c:        DUMY-RIPE
@@ -16,7 +14,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RIPE-DB-MNT
 mnt-by:         MNT-BELKA
 created:        2017-04-06T12:52:00Z
-last-modified:  2026-04-07T12:11:04Z
+last-modified:  2026-11-30T07:20:11Z
 source:         RIPE
 sponsoring-org: ORG-ATS13-RIPE
 remarks:        ****************************
