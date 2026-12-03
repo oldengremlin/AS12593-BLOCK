@@ -539,15 +539,15 @@ export:         to AS49505 announce ANY
 remarks:        ---------------------------------------------------------------
 remarks:        ----------- PEERINGs at IXes and direct PNI links: ------------
 remarks:        ---------------------------------------------------------------
-remarks:        Apple
-import:         from AS714 accept AS-APPLE
-export:         to AS714 announce AS-SELECTEL-MSK
 remarks:        Hurricane Electric
 import:         from AS6939 accept AS6939
 export:         to AS6939 announce AS-SELECTEL-MSK
 remarks:        AMS-IX
 import:         from AS6777 accept AS-AMS-IX-RS-SETS
 export:         to AS6777 announce AS-SELECTEL-MSK
+remarks:        CRELCOM
+import:         from AS6789 accept AS-CRELCOM
+export:         to AS6789 announce AS-SELECTEL-MSK
 remarks:        Microsoft
 import:         from AS8075 accept AS-MICROSOFT
 export:         to AS8075 announce AS-SELECTEL-MSK
@@ -750,6 +750,7 @@ remarks:        102 Rascom / AS20764
 remarks:        103 Telia / AS1299
 remarks:        104 TTK / AS20485
 remarks:        105 Rostelecom / AS12389
+remarks:        160 CRELCOM / AS6789
 remarks:        161 timernet.ru / AS47626
 remarks:        162 Yandex / AS13238
 remarks:        163 Cloud.ru / AS208677
@@ -791,7 +792,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-SELECTEL
 notify:         noc@selectel.ru
 created:        2017-10-16T13:23:55Z
-last-modified:  2026-11-30T13:54:34Z
+last-modified:  2026-12-01T10:22:20Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

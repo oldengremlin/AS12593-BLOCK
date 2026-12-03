@@ -139,6 +139,8 @@ mp-import:      afi ipv6 from AS6695 action pref=90; accept AS-DECIX-V6
 mp-export:      afi ipv6 to AS6695 announce AS-SOVAM-V6
 import:         from AS5605 action pref=90; accept AS-NETUSE
 export:         to AS5605 announce AS-SOVAM
+import:         from AS56557 action pref=100; accept AS56557
+export:         to AS56557 announce ANY
 import:         from AS20940 action pref=90; accept AS-AKAMAI
 export:         to AS20940 announce AS-SOVAM
 mp-import:      from AS20940 action pref=100; accept AS-AKAMAI
@@ -6134,7 +6136,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-11-30T09:05:21Z
+last-modified:  2026-12-01T06:29:16Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

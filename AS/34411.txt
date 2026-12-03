@@ -1,17 +1,86 @@
 aut-num:        AS34411
-as-name:        e-publish-as
-org:            ORG-JA443-RIPE
-import:         from AS25227 accept ANY
-export:         to AS25227 announce AS34411
-import:         from AS34327 accept ANY
-export:         to AS34327 announce AS34411
+as-name:        NETWORK
+remarks:
+remarks:        ._   _ _____ _______        _____  ____  _  __
+remarks:        | \ | | ____|_   _\ \      / / _ \|  _ \| |/ /
+remarks:        |  \| |  _|   | |  \ \ /\ / / | | | |_) | ' /
+remarks:        | |\  | |___  | |   \ V  V /| |_| |  _ <| . \
+remarks:        |_| \_|_____| |_|    \_/\_/  \___/|_| \_\_|\_\
+remarks:
+remarks:        # =========== INFO ============== #
+remarks:        NETWORK
+descr:          NetworK Infrastructure
+remarks:        WebSite: https://network.ms
+remarks:        ASNInfo: https://as218215.net
+remarks:        # ========== Contacts =========== #
+remarks:        # All Non-Tech Contact:  ABC      #
+remarks:        # Technical NOC Contact: NCO      #
+remarks:        # Technical SOC Contact: SOC      #
+remarks:        # Technical SRE Contact: SRE-RIPE #
+remarks:        # ========== UPSTREAMS ========== #
+remarks:        # ====== Hurricane Electric ===== #
+import:         from AS6939 accept ANY
+export:         to AS6939 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS6939 accept ANY
+mp-export:      afi ipv6.unicast to AS6939 announce AS34411:AS-NETWORK
+remarks:        # ============ iFog ============= #
+import:         from AS34927 accept ANY
+export:         to AS34927 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS34927 accept ANY
+mp-export:      afi ipv6.unicast to AS34927 announce AS34411:AS-NETWORK
+remarks:        # ========== Tschajera ========== #
+import:         from AS209022 accept ANY
+export:         to AS209022 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS209022 accept ANY
+mp-export:      afi ipv6.unicast to AS209022 announce AS34411:AS-NETWORK
+remarks:        # ======= ParadoxNetworks ======= #
+import:         from AS52025 accept ANY
+export:         to AS52025 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS52025 accept ANY
+mp-export:      afi ipv6.unicast to AS52025 announce AS34411:AS-NETWORK
+remarks:        # =========== VIRTUA ============ #
+import:         from AS35661 accept ANY
+export:         to AS35661 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS35661 accept ANY
+mp-export:      afi ipv6.unicast to AS35661 announce AS34411:AS-NETWORK
+remarks:        VSYS-VERIFY-e145746dcaa01561d5529a0a733f4282
+remarks:        # =========== MATHOST =========== #
+import:         from AS214762 accept ANY
+export:         to AS214762 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS214762 accept ANY
+mp-export:      afi ipv6.unicast to AS214762 announce AS34411:AS-NETWORK
+remarks:        # ========= LAKENETWORKS ======== #
+import:         from AS6517 accept ANY
+export:         to AS6517 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS6517 accept ANY
+mp-export:      afi ipv6.unicast to AS6517 announce AS34411:AS-NETWORK
+remarks:        # ========== HostHatch ========== #
+import:         from AS63473 accept ANY
+export:         to AS63473 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS63473 accept ANY
+mp-export:      afi ipv6.unicast to AS63473 announce AS34411:AS-NETWORK
+remarks:        # =========== NetLen ============ #
+import:         from AS44620 accept ANY
+export:         to AS44620 announce AS34411:AS-NETWORK
+mp-import:      afi ipv6.unicast from AS44620 accept ANY
+mp-export:      afi ipv6.unicast to AS44620 announce AS34411:AS-NETWORK
+remarks:        # =============================== #
+remarks:
+remarks:        #as-name e-publish-as
+remarks:        #import from AS25227 accept ANY
+remarks:        #export to AS25227 announce AS34411
+remarks:        #import from AS34327 accept ANY
+remarks:        #export to AS34327 announce AS34411
+remarks:
+org:            ORG-ZA333-RIPE
+sponsoring-org: ORG-IG165-RIPE
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
-mnt-by:         mnt-ru-e-publish-1
+mnt-by:         znetwork-mnt
 created:        2020-01-03T13:15:51Z
-last-modified:  2020-01-03T13:15:51Z
+last-modified:  2026-12-01T21:20:40Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -23,20 +92,21 @@ remarks:        ****************************
 
 as-num:         AS34411
 country:        RU
-as-name:        e-publish-as JSC "E-Publish"
+as-name:        NETWORK Artem Zinoviev
 
-organisation:   ORG-JA443-RIPE
-org-name:       JSC "E-Publish"
+organisation:   ORG-ZA333-RIPE
+org-name:       Artem Zinoviev
 country:        RU
-org-type:       LIR
-address:        Dummy address for ORG-JA443-RIPE
+org-type:       OTHER
+address:        Dummy address for ORG-ZA333-RIPE
 e-mail:         unread@ripe.net
-abuse-c:        AR57315-RIPE
-mnt-ref:        mnt-ru-e-publish-1
-mnt-by:         RIPE-NCC-HM-MNT
-mnt-by:         mnt-ru-e-publish-1
-created:        2019-12-30T14:55:08Z
-last-modified:  2026-05-13T07:07:16Z
+abuse-c:        ACR333-RIPE
+mnt-ref:        znetwork-mnt
+mnt-by:         znetwork-mnt
+mnt-ref:        ch-ifog-1-mnt
+mnt-ref:        SBMT
+created:        2026-10-24T10:39:07Z
+last-modified:  2026-12-01T07:46:03Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

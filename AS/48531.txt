@@ -21,6 +21,9 @@ import:         from AS31133
 import:         from AS34879
                 action pref=100;
                 accept AS-NGENIX-VVO
+import:         from AS40966
+                action pref=100;
+                accept as40966:AS-BIGWEB
 import:         from AS42038
                 action pref=100;
                 accept AS-VLADLINK
@@ -52,6 +55,8 @@ export:         to AS31133
                 announce AS-VLVROUTESERVER
 export:         to AS34879
                 announce AS-VLVROUTESERVER
+export:         to AS40966
+                announce AS-VLVROUTESERVER
 export:         to AS42038
                 announce AS-VLVROUTESERVER
 export:         to AS45018
@@ -74,11 +79,10 @@ remarks:
 remarks:        Please visit http://www.ix.ru/eng/vlv/routeserver.html
 remarks:        for more information on the VLV-IX Route Servers.
 remarks:        * -------------------------------------------------------------
-notify:         noc-ip@msk-ix.ru
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RUIX-MNT
 created:        2008-12-08T12:37:37Z
-last-modified:  2026-07-02T02:38:07Z
+last-modified:  2026-12-01T02:36:36Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

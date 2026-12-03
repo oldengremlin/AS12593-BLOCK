@@ -530,8 +530,6 @@ members:        AS-EST
 members:        AS-AVTODOR
                 # from AS20764:
 members:        AS20764:AS-RASCOM
-                # from AS20940:
-members:        AS-AKAMAI
                 # from AS20985:
 members:        AS-ARTX
                 # from AS21030:
@@ -1491,7 +1489,7 @@ remarks:        for more information on the MSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
 created:        2002-09-10T12:09:58Z
-last-modified:  2026-11-30T09:40:08Z
+last-modified:  2026-12-01T13:40:57Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -1612,6 +1610,8 @@ members:        AS-GOOGLE
 members:        AS39684
                 # from AS39927:
 members:        AS-ELIGHT
+                # from AS40966:
+members:        as40966:AS-BIGWEB
                 # from AS40995:
 members:        AS-CNLTD
                 # from AS41794:
@@ -1722,9 +1722,8 @@ remarks:        Please visit http://www.ix.ru/eng/nsk/routeserver.html
 remarks:        for more information on the NSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
-notify:         noc-ip@msk-ix.ru
 created:        2007-02-26T17:18:56Z
-last-modified:  2026-09-22T05:42:07Z
+last-modified:  2026-12-01T05:40:42Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -1991,8 +1990,6 @@ members:        AS-YANDEX
 members:        AS13335:AS-CLOUDFLARE
                 # from AS15169:
 members:        AS-GOOGLE
-                # from AS20940:
-members:        AS-AKAMAI
                 # from AS21030:
 members:        AS-CDNNOW
                 # from AS25091:
@@ -2157,9 +2154,8 @@ tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         AS3316-MNT
 mnt-by:         RUIX-MNT
-notify:         noc-ip@msk-ix.ru
 created:        2007-10-10T18:03:25Z
-last-modified:  2026-11-16T14:04:46Z
+last-modified:  2026-12-01T14:04:58Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -2227,6 +2223,8 @@ members:        AS-IP-MAX, AS-IP-MAX-V6
 members:        AS-CDN-MEGAFON
                 # from AS34879:
 members:        AS-NGENIX-VVO
+                # from AS40966:
+members:        as40966:AS-BIGWEB
                 # from AS42038:
 members:        AS-VLADLINK
                 # from AS45018:
@@ -2252,9 +2250,8 @@ remarks:
 remarks:        Please visit http://www.ix.ru/eng/vlv/routeserver.html
 remarks:        for more information on the VLV-IX Route Servers.
 remarks:        * -------------------------------------------------------------
-notify:         noc-ip@msk-ix.ru
 created:        2008-12-29T14:15:27Z
-last-modified:  2026-07-02T02:38:03Z
+last-modified:  2026-12-01T02:36:36Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -3111,6 +3108,9 @@ import:         from AS39684
 import:         from AS39927
                 action pref=100;
                 accept AS-ELIGHT
+import:         from AS40966
+                action pref=100;
+                accept as40966:AS-BIGWEB
 import:         from AS40995
                 action pref=100;
                 accept AS-CNLTD
@@ -3301,6 +3301,8 @@ export:         to AS39684
                 announce AS-NSKROUTESERVER
 export:         to AS39927
                 announce AS-NSKROUTESERVER
+export:         to AS40966
+                announce AS-NSKROUTESERVER
 export:         to AS40995
                 announce AS-NSKROUTESERVER
 export:         to AS41794
@@ -3407,9 +3409,8 @@ remarks:        Please visit http://www.ix.ru/eng/nsk/routeserver.html
 remarks:        for more information on the NSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
-notify:         noc-ip@msk-ix.ru
 created:        2007-02-16T08:08:53Z
-last-modified:  2026-09-22T05:42:03Z
+last-modified:  2026-12-01T05:40:43Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -3839,9 +3840,6 @@ import:         from AS13335
 import:         from AS15169
                 action pref=100;
                 accept AS-GOOGLE
-import:         from AS20940
-                action pref=100;
-                accept AS-AKAMAI
 import:         from AS21030
                 action pref=100;
                 accept AS-CDNNOW
@@ -4091,8 +4089,6 @@ export:         to AS13335
                 announce AS-SPBROUTESERVER
 export:         to AS15169
                 announce AS-SPBROUTESERVER
-export:         to AS20940
-                announce AS-SPBROUTESERVER
 export:         to AS21030
                 announce AS-SPBROUTESERVER
 export:         to AS25091
@@ -4238,7 +4234,7 @@ export:         to AS215182
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RUIX-MNT
 created:        2007-09-13T13:39:57Z
-last-modified:  2026-11-16T14:04:46Z
+last-modified:  2026-12-01T14:04:58Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -4904,6 +4900,9 @@ import:         from AS31133
 import:         from AS34879
                 action pref=100;
                 accept AS-NGENIX-VVO
+import:         from AS40966
+                action pref=100;
+                accept as40966:AS-BIGWEB
 import:         from AS42038
                 action pref=100;
                 accept AS-VLADLINK
@@ -4935,6 +4934,8 @@ export:         to AS31133
                 announce AS-VLVROUTESERVER
 export:         to AS34879
                 announce AS-VLVROUTESERVER
+export:         to AS40966
+                announce AS-VLVROUTESERVER
 export:         to AS42038
                 announce AS-VLVROUTESERVER
 export:         to AS45018
@@ -4957,11 +4958,10 @@ remarks:
 remarks:        Please visit http://www.ix.ru/eng/vlv/routeserver.html
 remarks:        for more information on the VLV-IX Route Servers.
 remarks:        * -------------------------------------------------------------
-notify:         noc-ip@msk-ix.ru
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RUIX-MNT
 created:        2008-12-08T12:37:37Z
-last-modified:  2026-07-02T02:38:07Z
+last-modified:  2026-12-01T02:36:36Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -5587,9 +5587,6 @@ import:         from AS20698
 import:         from AS20764
                 action pref=100;
                 accept AS20764:AS-RASCOM
-import:         from AS20940
-                action pref=100;
-                accept AS-AKAMAI
 import:         from AS20985
                 action pref=100;
                 accept AS-ARTX
@@ -7152,8 +7149,6 @@ export:         to AS20698
                 announce AS-MSKROUTESERVER
 export:         to AS20764
                 announce AS-MSKROUTESERVER
-export:         to AS20940
-                announce AS-MSKROUTESERVER
 export:         to AS20985
                 announce AS-MSKROUTESERVER
 export:         to AS21030
@@ -8091,7 +8086,7 @@ export:         to AS216334
 export:         to AS266925
                 announce AS-MSKROUTESERVER
 created:        2002-09-10T12:10:00Z
-last-modified:  2026-11-30T09:40:08Z
+last-modified:  2026-12-01T13:40:57Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
