@@ -2373,29 +2373,6 @@ remarks:        * To view the original object, please query the RIPE Database at
 remarks:        * http://www.ripe.net/whois
 remarks:        ****************************
 
-aut-num:        AS202795
-as-name:        Trans-Missia_AS
-org:            ORG-LA1757-RIPE
-import:         from AS62205 accept ANY
-export:         to AS62205 announce AS202795
-import:         from AS35000 accept ANY
-export:         to AS35000 announce AS202795
-admin-c:        DUMY-RIPE
-tech-c:         DUMY-RIPE
-status:         ASSIGNED
-mnt-by:         RIPE-NCC-END-MNT
-mnt-by:         LIDERTELECOM-mnt
-created:        2022-09-21T09:49:41Z
-last-modified:  2026-12-01T10:12:32Z
-source:         RIPE
-remarks:        ****************************
-remarks:        * THIS OBJECT IS MODIFIED
-remarks:        * Please note that all data that is generally regarded as personal
-remarks:        * data has been removed from this object.
-remarks:        * To view the original object, please query the RIPE Database at:
-remarks:        * http://www.ripe.net/whois
-remarks:        ****************************
-
 aut-num:        AS203006
 as-name:        ITS-AS
 org:            ORG-ITSL4-RIPE
@@ -4656,7 +4633,7 @@ remarks:        ****************************
 
 aut-num:        AS49404
 as-name:        RVS
-org:            ORG-RSL41-RIPE
+org:            ORG-TL989-RIPE
 sponsoring-org: ORG-LL38-RIPE
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
@@ -4665,7 +4642,7 @@ notify:         abuse@lanok.ru
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         LIDERTELECOM-mnt
 created:        2009-06-03T12:15:26Z
-last-modified:  2024-09-23T08:12:49Z
+last-modified:  2026-12-02T09:03:05Z
 source:         RIPE
 import:         from AS47165 accept ANY
 export:         to AS47165 announce AS49404:AS-RVS
@@ -5079,116 +5056,118 @@ aut-num:        AS51028
 as-name:        SVOLS-AS
 org:            ORG-ZL74-RIPE
 remarks:        ======Uplinks======
-remarks:        -----------Peering Ltd-----------
-import:         from AS50952 action pref=100; accept ANY
+remarks:        -----------Global Network Management Inc (DATA-IX)-----------
+import:         from AS50952 action pref=140; accept ANY
 export:         to AS50952 announce AS-SVOLS
 remarks:        -----------TRANSTELECOM-----------
-import:         from AS20485 action pref=100; accept ANY
+import:         from AS20485 action pref=125; accept ANY
 export:         to AS20485 announce AS-SVOLS
 remarks:        -----------Rostelecom-----------
-import:         from AS12389 action pref=100; accept ANY
+import:         from AS12389 action pref=125; accept ANY
 export:         to AS12389 announce AS-SVOLS
 remarks:        -----------Fiord-----------
-import:         from AS28917 action pref=100; accept ANY
+import:         from AS28917 action pref=125; accept ANY
 export:         to AS28917 announce AS-SVOLS
-remarks:        -----------Global-Net-----------
-import:         from AS31500 action pref=100; accept ANY
+remarks:        -----------Global Network Management Inc (GlobalNet)-----------
+import:         from AS31500 action pref=125; accept ANY
 export:         to AS31500 announce AS-SVOLS
 remarks:        -----------Inetcom-----------
-import:         from AS35598 action pref=100; accept ANY
+import:         from AS35598 action pref=125; accept ANY
 export:         to AS35598 announce AS-SVOLS
 remarks:        ======Downlinks======
 remarks:        -----------LLC "Zummer"-----------
-import:         from AS49479 action pref=200; accept AS49479
+import:         from AS49479 action pref=225; accept AS49479
 export:         to AS49479 announce ANY
 remarks:        -----------Dancer LLC-----------
-import:         from AS52015 action pref=200; accept AS-DANCER
+import:         from AS52015 action pref=225; accept AS-DANCER
 export:         to AS52015 announce ANY
-import:         from AS59612 action pref=200; accept AS59612
-export:         to AS59612 announce ANY
-import:         from AS61318 action pref=200; accept AS61318
-export:         to AS61318 announce ANY
-remarks:        -----------Jamal-Kontinent Ltd-----------
-import:         from AS50536 action pref=200; accept AS50536
+remarks:        -----------Jamal-Kontinent Ltd (JSC Sigma-KTV)-----------
+import:         from AS50536 action pref=225; accept AS50536
 export:         to AS50536 announce ANY
 remarks:        -----------Nadym Svyaz Servis-----------
-import:         from AS50916 action pref=200; accept AS50916
+import:         from AS50916 action pref=225; accept AS50916
 export:         to AS50916 announce ANY
 remarks:        -----------Connect LLC-----------
-import:         from AS50158 action pref=200; accept AS-CONNECT
+import:         from AS50158 action pref=225; accept AS-CONNECT
 export:         to AS50158 announce ANY
-remarks:        -----------Aileron LLC-----------
-import:         from AS59726 action pref=200; accept AS59726
-export:         to AS59726 announce ANY
 remarks:        -----------Arctel LLC-----------
-import:         from AS42521 action pref=200; accept AS42521:AS-ARCTIC
+import:         from AS42521 action pref=225; accept AS42521:AS-ARCTIC
 export:         to AS42521 announce ANY
 remarks:        -----------Yamal-Soft 2003 Ltd.-----------
-import:         from AS42608 action pref=200; accept AS42608
+import:         from AS42608 action pref=225; accept AS42608
 export:         to AS42608 announce ANY
 remarks:        -----------JSC Pursvyaz-----------
-import:         from AS43908 action pref=200; accept AS43908
+import:         from AS43908 action pref=225; accept AS43908
 export:         to AS43908 announce ANY
+remarks:        -----------LLC 12BIT-----------
+import:         from AS41904 action pref=225; accept AS-12BIT
+export:         to AS41904 announce ANY
 remarks:        -----------12 bit LLC-----------
 import:         from AS205135 action pref=200; accept AS205135
 export:         to AS205135 announce ANY
 remarks:        -----------Courier Plus Ltd-----------
-import:         from AS44172 action pref=200; accept AS-COURIER-PLUS
+import:         from AS44172 action pref=225; accept AS-COURIER-PLUS
 export:         to AS44172 announce ANY
 remarks:        -----------UTEKTV-----------
-import:         from AS60873 action pref=200; accept AS60873
+import:         from AS60873 action pref=225; accept AS60873
 export:         to AS60873 announce ANY
 remarks:        -----------CityLink Ltd-----------
-import:         from AS47236 action pref=200; accept AS-SET-CL
-export:         to AS47236 announce ANY
+import:         from AS50916 action pref=225; accept AS50916
+export:         to AS50916 announce ANY
 remarks:        -----------N-Telecom Ltd-----------
-import:         from AS60067 action pref=200; accept AS60067
+import:         from AS60067 action pref=225; accept AS60067
 export:         to AS60067 announce ANY
 remarks:        -----------Ekaterinburg-2000 LLC-----------
-import:         from AS31499 action pref=200; accept AS-MOTIV
+import:         from AS31499 action pref=225; accept AS-MOTIV
 export:         to AS31499 announce ANY
 remarks:        -----------Ezerdi LLC-----------
-import:         from AS203118 action pref=200; accept AS203118:AS-EZERDI
+import:         from AS203118 action pref=225; accept AS203118:AS-EZERDI
 export:         to AS203118 announce ANY
 remarks:        -----------"Russian company" LLC-----------
-import:         from AS15493 action pref=200; accept AS-RUSCOMP
+import:         from AS15493 action pref=225; accept AS-RUSCOMP
 export:         to AS15493 announce ANY
 remarks:        -----------Andial Ltd.-----------
-import:         from AS208780 action pref=200; accept AS208780
+import:         from AS208780 action pref=225; accept AS208780
 export:         to AS208780 announce ANY
 remarks:        -----------Metroset Ltd-----------
-import:         from AS50923 action pref=200; accept AS-METRO-SET
+import:         from AS50923 action pref=225; accept AS-METRO-SET
 export:         to AS50923 announce ANY
 remarks:        -----------OKKO LLC-----------
-import:         from AS211609 action pref=200; accept AS211609
+import:         from AS211609 action pref=225; accept AS211609
 export:         to AS211609 announce ANY
-remarks:        -----------LLC 12BIT-----------
-import:         from AS41904 action pref=200; accept AS-12BIT
-export:         to AS41904 announce ANY
 remarks:        -----------LLC Zero Kilometer-----------
-import:         from AS57277 action pref=200; accept AS-BAIKAL-IX-TRANSIT
+import:         from AS57277 action pref=225; accept AS-BAIKAL-IX-TRANSIT
 export:         to AS57277 announce ANY
 remarks:        -----------Elektronnyj Yugansk Ltd-----------
-import:         from AS59559 action pref=200; accept AS59559
+import:         from AS59559 action pref=225; accept AS59559
 export:         to AS59559 announce ANY
 remarks:        ----------- LLC IVI.RU -----------
-import:         from AS57629 action pref=200; accept AS57629
+import:         from AS57629 action pref=225; accept AS57629
 export:         to AS57629 announce ANY
 remarks:        ----------- LLC "NZRRTA" -----------
-import:         from AS211173 action pref=200; accept AS211173
+import:         from AS211173 action pref=225; accept AS211173
 export:         to AS211173 announce ANY
-remarks:        ----------- Russian Company Sever LLC-----------
-import:         from AS44847 action pref=200; accept AS44847
+remarks:        ----------- "Russian company" LLC (NOVATEK-NTC-AS)-----------
+import:         from AS44847 action pref=225; accept AS44847
 export:         to AS44847 announce ANY
 remarks:        ----------- 23Net-----------
-import:         from AS60245 action pref=200; accept AS-23NET
+import:         from AS60245 action pref=225; accept AS-23NET
 export:         to AS60245 announce ANY
 remarks:        ----------- Gerkon LTD (7com)-----------
-import:         from AS42498 action pref=200; accept AS-GERCON
+import:         from AS42498 action pref=225; accept AS-GERCON
 export:         to AS42498 announce ANY
 remarks:        ======Peers======
+remarks:        -----------Citytelecom LLC (Filanco LTD)-----------
+import:         from AS29076 action pref=125; accept AS-CLOUD-IX-PRO
+export:         to AS29076 announce AS-SVOLS
+remarks:        -----------Global Network Management Inc (GLOBAL-IX)-----------
+import:         from AS31500 action pref=140; accept AS-GLOBAL-IX
+export:         to AS31500 announce AS-SVOLS
+remarks:        -----------Joint stock company "For" (K-Telecom)-----------
+import:         from AS48642 action pref=175; accept AS-KT-RU
+export:         to AS48642 announce AS-SVOLS
 remarks:        -----------JSC Intersvyaz-2-----------
-import:         from AS8369 action pref=150; accept AS-INTERSVYAZ
+import:         from AS8369 action pref=175; accept AS-INTERSVYAZ
 export:         to AS8369 announce AS-SVOLS
 remarks:        -----------MSK-IX-RS-----------
 import:         from AS8631 action pref=150; accept AS-MSKROUTESERVER
@@ -5196,32 +5175,35 @@ export:         to AS8631 announce AS-SVOLS
 remarks:        -----------EKT-IX-RS-----------
 import:         from AS43213 action pref=150; accept AS-EKTROUTESERVER
 export:         to AS43213 announce AS-SVOLS
-remarks:        -----------INSYS LLC-----------
-import:         from AS28890 action pref=155; accept AS28890
-export:         to AS28890 announce AS-SVOLS
+remarks:        -----------NSK-IX-RS-----------
+import:         from AS42403 action pref=150; accept AS-NSKROUTESERVER
+export:         to AS42403 announce AS-SVOLS
+remarks:        -----------LLC Zero Kilometer (BAIKAL-IX-AS)-----------
+import:         from AS48586 action pref=150; accept AS-BAIKAL-IX-PEERS
+export:         to AS48586 announce AS-SVOLS
 remarks:        -----------CJSC Russian company-----------
-import:         from AS15493 action pref=155; accept AS-RUSCOMP
+import:         from AS15493 action pref=175; accept AS-RUSCOMP
 export:         to AS15493 announce AS-SVOLS
 remarks:        -----------"Permtelecom" Ltd-----------
-import:         from AS39735 action pref=165; accept AS39735
+import:         from AS39735 action pref=175; accept AS39735
 export:         to AS39735 announce AS-SVOLS
-remarks:        -----------Piter-IX-----------
-import:         from AS50817 action pref=160; accept ANY
+remarks:        -----------Piter-IX (RU-PITER-IX-SPB)-----------
+import:         from AS50817 action pref=100; accept as-piter-ix
 export:         to AS50817 announce AS-SVOLS
-remarks:        -----------NSK-IX-----------
-import:         from AS42403 action pref=160; accept AS-NSKROUTESERVER
-export:         to AS42403 announce AS-SVOLS
+remarks:        -----------Piter-IX (RU-PITER-IX-MSK)-----------
+import:         from AS49869 action pref=100; accept as-piter-ix-msk
+export:         to AS49869 announce AS-SVOLS
 remarks:        -----------LLC Cifrovie Seti Urala-----------
-import:         from AS209307 action pref=150; accept AS-CNX-EKB
+import:         from AS209307 action pref=175; accept AS-CNX-EKB
 export:         to AS209307 announce AS-SVOLS
 remarks:        -----------Lifestream Ltd-----------
 import:         from AS200976 action pref=175; accept AS-LIFESTREAM
 export:         to AS200976 announce AS-SVOLS
 remarks:        -----------JSC "Ufanet"-----------
-import:         from AS24955 action pref=165; accept AS-UBN
+import:         from AS24955 action pref=175; accept AS-UBN
 export:         to AS24955 announce AS-SVOLS
 remarks:        -----------SEA-IX (IpNetcom LLC)-----------
-import:         from AS59428 action pref=165; accept AS-KRD-RS
+import:         from AS59428 action pref=150; accept AS-KRD-RS
 export:         to AS59428 announce AS-SVOLS
 remarks:        ====================================================
 remarks:        BGP communities accepted from downstream
@@ -5236,9 +5218,9 @@ remarks:        00 - Cloud-IX
 remarks:        01 - Fiord
 remarks:        02 - Rostelecom
 remarks:        03 - MSK-IX
-remarks:        04 - Data-IX
+remarks:        04 - DATA-IX
 remarks:        05 - Inetcom
-remarks:        06 - GlobalNET
+remarks:        06 - GlobalNet
 remarks:        07 - Transtelecom
 remarks:        08 - Piter-IX
 remarks:        X - Action
@@ -5286,7 +5268,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         LIDERTELECOM-mnt
 mnt-by:         SVOLS-MNT
 created:        2010-05-19T10:19:23Z
-last-modified:  2026-11-19T08:52:47Z
+last-modified:  2026-12-02T06:40:15Z
 source:         RIPE
 sponsoring-org: ORG-LL38-RIPE
 remarks:        ****************************

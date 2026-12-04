@@ -590,6 +590,9 @@ remarks:
 import:         from AS201083 action pref=50; accept AS201083;
 export:         to AS201083 announce {0.0.0.0/0};
 remarks:
+import:         from AS202537 action pref=50; accept AS202537;
+export:         to AS202537 announce ANY;
+remarks:
 import:         from AS204272 action pref=50; accept AS204272;
 export:         to AS204272 announce ANY;
 remarks:
@@ -1242,6 +1245,9 @@ remarks:
 mp-import:      afi ipv6.unicast from AS201083 action pref=50; accept AS201083;
 mp-export:      afi ipv6.unicast to AS201083 announce any;
 remarks:
+mp-import:      afi ipv6.unicast from AS202537 action pref=50; accept AS202537;
+mp-export:      afi ipv6.unicast to AS202537 announce any;
+remarks:
 mp-import:      afi ipv6.unicast from AS204272 action pref=50; accept AS204272;
 mp-export:      afi ipv6.unicast to AS204272 announce any;
 remarks:
@@ -1533,7 +1539,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         CITYTELECOM-RIPE-MNT
 notify:         registry@citytelecom.ru
 created:        2011-01-08T19:33:27Z
-last-modified:  2026-11-24T21:00:02Z
+last-modified:  2026-12-02T21:00:03Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

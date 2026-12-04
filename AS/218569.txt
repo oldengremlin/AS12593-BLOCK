@@ -16,11 +16,10 @@ remarks:        FREE IPv6 TRANSIT
 remarks:        ------------------------------------------------------------
 remarks:
 remarks:        We provide free IPv6 transit to networks that need it.
-remarks:        Available at Amsterdam, over GRE, IP6TNL, IPIP/SIT
-remarks:        or VXLAN tunnels, or at any of the exchanges listed below.
+remarks:        Available in Amsterdam over supported tunnels or at participating IXPs.
 remarks:
-remarks:        Full IPv6 table, RPKI and IRR filtering on all sessions,
-remarks:        BGP communities for prepending and selective announcement,
+remarks:        Full IPv6 table or default route, RPKI validation and
+remarks:        IRR filtering where configured, BGP communities for prepending and selective announcement,
 remarks:        BFD and RFC 9234 roles on request.
 remarks:
 remarks:        To request transit, mail noc@as218569.net or message
@@ -51,7 +50,7 @@ export:         to AS214205 announce AS218569:AS-PODRIL1AK2
 mp-import:      afi ipv6.unicast from AS214205 accept ANY
 mp-export:      afi ipv6.unicast to AS214205 announce AS218569:AS-PODRIL1AK2
 remarks:
-remarks:        Lungu Stefan - NINE IX
+remarks:        Lungu Stefan - NINE IX (Amsterdam) and Dusseldorf
 import:         from AS205941 accept ANY
 export:         to AS205941 announce AS218569:AS-PODRIL1AK2
 mp-import:      afi ipv6.unicast from AS205941 accept ANY
@@ -86,14 +85,20 @@ remarks:        Peering
 remarks:        ============================================================
 remarks:
 remarks:        Hurricane Electric - NINE IX and INTERIX (IPv4)
-import:         from AS6939 accept AS-HURRICANE
+import:         from AS6939 accept ANY
 export:         to AS6939 announce AS218569:AS-PODRIL1AK2
 remarks:
 remarks:        Cloudflare - INTERIX, Amsterdam
-import:         from AS13335 accept AS13335:AS-CLOUDFLARE
+import:         from AS13335 accept ANY
 export:         to AS13335 announce AS218569:AS-PODRIL1AK2
-mp-import:      afi ipv6.unicast from AS13335 accept AS13335:AS-CLOUDFLARE
+mp-import:      afi ipv6.unicast from AS13335 accept ANY
 mp-export:      afi ipv6.unicast to AS13335 announce AS218569:AS-PODRIL1AK2
+remarks:
+remarks:        AS215419 - Amsterdam
+import:         from AS215419 accept AS215419:AS-CUSTOMERS
+export:         to AS215419 announce AS218569:AS-PODRIL1AK2
+mp-import:      afi ipv6.unicast from AS215419 accept AS215419:AS-CUSTOMERS
+mp-export:      afi ipv6.unicast to AS215419 announce AS218569:AS-PODRIL1AK2
 remarks:
 remarks:        Lynqia - Amsterdam
 import:         from AS213409 accept AS213409:AS-LYNQIA
@@ -105,8 +110,12 @@ remarks:        ============================================================
 remarks:        Downstreams
 remarks:        ============================================================
 remarks:
+remarks:        AS215593 - Amsterdam
+mp-import:      afi ipv6.unicast from AS215593 accept ANY
+mp-export:      afi ipv6.unicast to AS215593 announce {::/0}
+remarks:
 remarks:        Petr Buzikov - Amsterdam
-mp-import:      afi ipv6.unicast from AS219442 accept AS219442
+mp-import:      afi ipv6.unicast from AS219442 accept ANY
 mp-export:      afi ipv6.unicast to AS219442 announce ANY
 remarks:
 remarks:        Aria Jahangiri Far - Amsterdam
@@ -127,16 +136,12 @@ export:         to AS197324 announce ANY
 mp-import:      afi ipv6.unicast from AS197324 accept AS197324:AS-BGP43
 mp-export:      afi ipv6.unicast to AS197324 announce ANY
 remarks:
-remarks:        Vadim Deynichenko - Amsterdam
-mp-import:      afi ipv6.unicast from AS219297 accept AS219297
-mp-export:      afi ipv6.unicast to AS219297 announce ANY
-remarks:
 remarks:        EMIRASLAN EMIRASLANOV - EVIX, Amsterdam
-mp-import:      afi ipv6.unicast from AS219310 accept AS219310
+mp-import:      afi ipv6.unicast from AS219310 accept ANY
 mp-export:      afi ipv6.unicast to AS219310 announce ANY
 remarks:
 remarks:        LendNodes - Amsterdam
-mp-import:      afi ipv6.unicast from AS214079 accept AS214079
+mp-import:      afi ipv6.unicast from AS214079 accept ANY
 mp-export:      afi ipv6.unicast to AS214079 announce ANY
 remarks:
 remarks:        Nariman Mammadov - Amsterdam
@@ -147,16 +152,22 @@ remarks:        ============================================================
 remarks:        Internet Exchanges
 remarks:        ============================================================
 remarks:
+remarks:        NeverIX VEL - Dusseldorf
+import:         from AS403201 accept ANY
+export:         to AS403201 announce AS218569:AS-PODRIL1AK2
+mp-import:      afi ipv6.unicast from AS403201 accept ANY
+mp-export:      afi ipv6.unicast to AS403201 announce AS218569:AS-PODRIL1AK2
+remarks:
 remarks:        INTERIX - Amsterdam
-import:         from AS56584 accept AS56584:AS-INTERIX
+import:         from AS56584 accept ANY
 export:         to AS56584 announce AS218569:AS-PODRIL1AK2
-mp-import:      afi ipv6.unicast from AS56584 accept AS56584:AS-INTERIX
+mp-import:      afi ipv6.unicast from AS56584 accept ANY
 mp-export:      afi ipv6.unicast to AS56584 announce AS218569:AS-PODRIL1AK2
 remarks:
 remarks:        NINE IX - Amsterdam
-import:         from AS31561 accept AS31561:AS-MEMBERS
+import:         from AS31561 accept ANY
 export:         to AS31561 announce AS218569:AS-PODRIL1AK2
-mp-import:      afi ipv6.unicast from AS31561 accept AS31561:AS-MEMBERS
+mp-import:      afi ipv6.unicast from AS31561 accept ANY
 mp-export:      afi ipv6.unicast to AS31561 announce AS218569:AS-PODRIL1AK2
 remarks:
 remarks:        Kawaii IX - Amsterdam
@@ -172,22 +183,26 @@ mp-import:      afi ipv6.unicast from AS48193 accept ANY
 mp-export:      afi ipv6.unicast to AS48193 announce AS218569:AS-PODRIL1AK2
 remarks:
 remarks:        EVIX - Amsterdam and Fremont
-import:         from AS137933 accept AS-EVIX
+import:         from AS137933 accept ANY
 export:         to AS137933 announce AS218569:AS-PODRIL1AK2
-mp-import:      afi ipv6.unicast from AS137933 accept AS-EVIX
+mp-import:      afi ipv6.unicast from AS137933 accept ANY
 mp-export:      afi ipv6.unicast to AS137933 announce AS218569:AS-PODRIL1AK2
-import:         from AS209762 accept AS-EVIX
+import:         from AS209762 accept ANY
 export:         to AS209762 announce AS218569:AS-PODRIL1AK2
-mp-import:      afi ipv6.unicast from AS209762 accept AS-EVIX
+mp-import:      afi ipv6.unicast from AS209762 accept ANY
 mp-export:      afi ipv6.unicast to AS209762 announce AS218569:AS-PODRIL1AK2
 remarks:
 remarks:        4IXP - Zurich (RS1, RS2 and RS3)
-mp-import:      afi ipv6.unicast from AS35708 accept AS-4IXP
+mp-import:      afi ipv6.unicast from AS35708 accept ANY
 mp-export:      afi ipv6.unicast to AS35708 announce AS218569:AS-PODRIL1AK2
 remarks:
 remarks:        ============================================================
 remarks:        Route Collectors
 remarks:        ============================================================
+remarks:
+remarks:        NeverIX VEL - Dusseldorf (AS403201)
+remarks:        Separate IPv4 and IPv6 collector sessions export the full table.
+remarks:        No routes are imported from these collector sessions.
 remarks:
 remarks:        bgp.tools
 import:         from AS212232 accept NOT ANY
@@ -209,7 +224,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PODRIL1AK2-MNT
 created:        2026-09-28T06:20:55Z
-last-modified:  2026-10-30T17:11:42Z
+last-modified:  2026-12-02T13:38:39Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

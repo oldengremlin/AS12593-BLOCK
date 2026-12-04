@@ -582,7 +582,6 @@ members:        AS214205:AS-ZVSHOSTING
 members:        AS209870:AS-CYLO
 members:        AS218916
 members:        AS-ETELRU
-members:        AS34550
 members:        AS-ISP-EXSTREAM
 members:        AS210880:AS-ARDADAGLIOGLU
 members:        AS-ITK
@@ -602,7 +601,7 @@ mnt-by:         ru-piter-ix-1-mnt
 mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 created:        2022-02-09T23:05:11Z
-last-modified:  2026-11-25T13:51:52Z
+last-modified:  2026-12-02T15:38:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -731,7 +730,6 @@ members:        AS44927
 members:        AS205429
 members:        AS-ETELRU
 members:        AS-TRYTEK
-members:        AS34550
 members:        AS-ISP-EXSTREAM
 members:        as-di-di
 members:        AS-PIRIXINET
@@ -746,7 +744,7 @@ mnt-by:         ru-piter-ix-1-mnt
 mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 created:        2020-11-06T12:10:10Z
-last-modified:  2026-11-24T15:36:17Z
+last-modified:  2026-12-02T15:38:20Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -767,6 +765,7 @@ members:        AS204720
 members:        AS205216
 members:        AS60936
 members:        AS205226
+members:        AS-DELTA-DED-SET
 members:        AS44854
 members:        AS61223
 members:        AS-SET-SVEN
@@ -792,6 +791,7 @@ members:        AS196638
 members:        AS39900
 members:        AS42893
 members:        AS42946
+members:        AS48995
 members:        AS43567
 members:        AS44532
 members:        AS47363
@@ -1347,7 +1347,7 @@ mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         PITER-IX-MNT
 created:        2023-08-15T18:17:57Z
-last-modified:  2026-11-25T13:19:24Z
+last-modified:  2026-12-02T14:54:20Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -3699,6 +3699,8 @@ import:         from AS60936 action pref=100; accept AS60936
 export:         to AS60936 announce as-piter-ix-msk
 import:         from AS49824 action pref=100; accept AS-ACTPA
 export:         to AS49824 announce as-piter-ix-msk
+import:         from AS213220 action pref=100; accept AS-DELTA-DED-SET
+export:         to AS213220 announce as-piter-ix-msk
 import:         from AS61223 action pref=100; accept AS61223
 export:         to AS61223 announce as-piter-ix-msk
 import:         from AS393905 action pref=100; accept AS55285:AS-ALL
@@ -3721,6 +3723,8 @@ import:         from AS208673 action pref=100; accept AS208673
 export:         to AS208673 announce as-piter-ix-msk
 import:         from AS208992 action pref=100; accept AS208992
 export:         to AS208992 announce as-piter-ix-msk
+import:         from AS48995 action pref=100; accept AS48995
+export:         to AS48995 announce as-piter-ix-msk
 import:         from AS48654 action pref=100; accept AS-BALNET
 export:         to AS48654 announce as-piter-ix-msk
 import:         from AS198610 action pref=100; accept AS-BEGET
@@ -4701,7 +4705,7 @@ mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         MNT-PIN
 created:        2020-01-15T13:11:49Z
-last-modified:  2026-11-24T15:36:56Z
+last-modified:  2026-12-02T14:54:40Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -4746,6 +4750,8 @@ import:         from AS49542 action pref=100; accept AS-ARTPLANET
 export:         to AS49542 announce as-piter-ix
 import:         from AS49403 action pref=100; accept AS-AVK-WELLCOM
 export:         to AS49403 announce as-piter-ix
+import:         from AS213220 action pref=100; accept AS-DELTA-DED-SET
+export:         to AS213220 announce as-piter-ix
 import:         from AS60936 action pref=100; accept AS60936
 export:         to AS60936 announce as-piter-ix
 import:         from AS212591 action pref=100; accept AS212591:AS-PLTFRMS
@@ -4784,6 +4790,8 @@ import:         from AS44020 action pref=100; accept AS-CLN
 export:         to AS44020 announce as-piter-ix
 import:         from AS13335 action pref=100; accept AS-CLOUDFLARE
 export:         to AS13335 announce as-piter-ix
+import:         from AS48995 action pref=100; accept AS48995
+export:         to AS48995 announce as-piter-ix
 import:         from AS60771 action pref=100; accept AS-COMITEN
 export:         to AS60771 announce as-piter-ix
 import:         from AS39823 action pref=100; accept AS-COMPIC
@@ -5875,7 +5883,7 @@ remarks:        214630 64755 203410 64756 218569 64757
 remarks:        213452 64758 203695 64759 201147 64760
 remarks:        213077 64761 218545 64762 201398 64763
 remarks:        215760 64764 197719 64765 206649 64766
-remarks:        218229 64767
+remarks:        218229 64767 213220 64768
 remarks:        }
 remarks:        [65100-65535] GID - group id
 remarks:        {
@@ -5915,7 +5923,7 @@ mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         PITER-IX-MNT
 created:        2010-03-30T12:19:53Z
-last-modified:  2026-11-30T15:55:58Z
+last-modified:  2026-12-02T14:46:49Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

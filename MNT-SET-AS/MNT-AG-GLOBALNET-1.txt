@@ -3460,6 +3460,7 @@ remarks:        218023 - 64733
 remarks:        202999 - 64734
 remarks:        219095 - 64735
 remarks:        203323 - 64736
+remarks:        207353 - 64731
 remarks:
 remarks:
 remarks:        -- Uplinks(technical usage)
@@ -5123,6 +5124,8 @@ import:         from AS219095  accept   AS219095
 export:         to   AS219095  announce AS-DATAIX
 import:         from AS203323  accept   AS203323:AS-OPENSENT
 export:         to   AS203323  announce AS-DATAIX
+import:         from AS207353  accept   AS207353
+export:         to   AS207353  announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS54994   accept   AS54994:AS-ALL
 mp-export:      afi ipv6.unicast to   AS54994   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS62014   accept   AS62014
@@ -6803,6 +6806,8 @@ mp-import:      afi ipv6.unicast from AS219095  accept   AS219095
 mp-export:      afi ipv6.unicast to   AS219095  announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS203323  accept   AS203323:AS-OPENSENT
 mp-export:      afi ipv6.unicast to   AS203323  announce AS-DATAIX
+mp-import:      afi ipv6.unicast from AS207353  accept   AS207353
+mp-export:      afi ipv6.unicast to   AS207353  announce AS-DATAIX
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 status:         ASSIGNED
@@ -6810,7 +6815,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PEERING-MNT
 mnt-by:         mnt-ag-globalnet-1
 created:        2010-04-29T11:00:51Z
-last-modified:  2026-12-01T14:01:55Z
+last-modified:  2026-12-02T14:01:54Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
