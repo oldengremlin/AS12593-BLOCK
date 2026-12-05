@@ -1840,6 +1840,10 @@ import:         from AS51685 action pref=100; accept AS51685:AS-Micron-Media
 export:         to AS51685 announce ANY
 mp-import:      from AS51685 action pref=100; accept AS51685:AS-Micron-Media-V6
 mp-export:      to AS51685 announce ANY
+import:         from AS39922 action pref=100; accept AS39922
+export:         to AS39922 announce AS-SOVAM
+mp-import:      from AS39922 action pref=100; accept AS39922
+mp-export:      to AS39922 announce {::/0}
 import:         from AS34887 action pref=100; accept AS34887
 export:         to AS34887 announce ANY
 import:         from AS218566 action pref=100; accept AS218566:AS-VFBANK
@@ -6136,7 +6140,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-12-01T06:29:16Z
+last-modified:  2026-12-03T12:03:26Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

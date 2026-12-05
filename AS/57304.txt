@@ -6,7 +6,7 @@ remarks:        ---------------------------------------------------------------
 remarks:        ***************** RETNRU IPv4 Routing Policy ******************
 remarks:        ---------------------------------------------------------------
 remarks:
-import:         from   AS1299 action pref=200; accept   AS1299:AS-TWELVE99-V4
+import:         from   AS1299 action pref=200; accept   ANY
 export:         to     AS1299                  announce AS57304:AS-RETN-RU
 import:         from   AS2854 action pref=100; accept   AS-ROSPRINT
 export:         to     AS2854                  announce ANY
@@ -202,6 +202,8 @@ import:         from  AS31690 action pref=100; accept   AS-GTSS
 export:         to    AS31690                  announce ANY
 import:         from  AS32590 action pref=200; accept   AS-VALVE
 export:         to    AS32590                  announce AS57304:AS-RETN-RU
+import:         from  AS32934 action pref=200; accept   AS-FACEBOOK
+export:         to    AS32934                  announce AS57304:AS-RETN-RU
 import:         from  AS33902 action pref=100; accept   AS33902
 export:         to    AS33902                  announce ANY
 import:         from  AS33936 action pref=100; accept   AS33936
@@ -1103,7 +1105,7 @@ remarks:        ---------------------------------------------------------------
 remarks:        ***************** RETNRU IPv6 Routing Policy ******************
 remarks:        ---------------------------------------------------------------
 remarks:
-mp-import:      afi ipv6.unicast from   AS1299 action pref=200; accept   AS1299:AS-TWELVE99-V6
+mp-import:      afi ipv6.unicast from   AS1299 action pref=200; accept   ANY
 mp-export:      afi ipv6.unicast to     AS1299                  announce AS57304:AS-RETN6-RU
 mp-import:      afi ipv6.unicast from   AS2854 action pref=100; accept   AS-OBSRUSSIA6
 mp-export:      afi ipv6.unicast to     AS2854                  announce ANY
@@ -1251,6 +1253,8 @@ mp-import:      afi ipv6.unicast from  AS31566 action pref=100; accept   AS-SKYN
 mp-export:      afi ipv6.unicast to    AS31566                  announce ANY
 mp-import:      afi ipv6.unicast from  AS32590 action pref=200; accept   AS-VALVE
 mp-export:      afi ipv6.unicast to    AS32590                  announce AS57304:AS-RETN6-RU
+mp-import:      afi ipv6.unicast from  AS32934 action pref=200; accept   AS-FACEBOOK
+mp-export:      afi ipv6.unicast to    AS32934                  announce AS57304:AS-RETN6-RU
 mp-import:      afi ipv6.unicast from  AS34545 action pref=100; accept   AS34545
 mp-export:      afi ipv6.unicast to    AS34545                  announce ANY
 mp-import:      afi ipv6.unicast from  AS34574 action pref=100; accept   AS34574
@@ -1707,7 +1711,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-RETNRU
 notify:         mntrdb@retn.ru
 created:        2022-10-25T12:28:34Z
-last-modified:  2026-11-30T19:59:13Z
+last-modified:  2026-12-03T19:59:13Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

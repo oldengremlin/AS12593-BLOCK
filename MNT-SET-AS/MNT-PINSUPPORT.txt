@@ -1077,6 +1077,7 @@ members:        AS-LANTA
 members:        AS-STATION
 members:        AS-LINER
 members:        AS-TMPK
+members:        AS216367:AS-FUSSELIG
 members:        AS197868
 members:        AS-INNETRA
 members:        AS47363
@@ -1303,7 +1304,7 @@ mnt-by:         ru-piter-ix-1-mnt
 mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 created:        2022-02-09T23:05:11Z
-last-modified:  2026-12-02T15:38:01Z
+last-modified:  2026-12-03T14:24:21Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -4172,6 +4173,8 @@ import:         from AS44254 action pref=100; accept AS44254
 export:         to AS44254 announce as-piter-ix-fra
 import:         from AS50509 action pref=100; accept AS-TRANSROUTE
 export:         to AS50509 announce as-piter-ix-fra
+import:         from AS216367 action pref=100; accept AS216367:AS-FUSSELIG
+export:         to AS216367 announce as-piter-ix-fra
 import:         from AS58349 action pref=100; accept AS-INNETRA
 export:         to AS58349 announce as-piter-ix-fra
 import:         from AS58158 action pref=100; accept AS58158
@@ -4491,7 +4494,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 created:        2022-02-09T08:46:05Z
-last-modified:  2026-11-12T08:05:21Z
+last-modified:  2026-12-03T14:24:41Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -6974,7 +6977,8 @@ remarks:        214630 64755 203410 64756 218569 64757
 remarks:        213452 64758 203695 64759 201147 64760
 remarks:        213077 64761 218545 64762 201398 64763
 remarks:        215760 64764 197719 64765 206649 64766
-remarks:        218229 64767 213220 64768
+remarks:        218229 64767 213220 64768 216367 64769
+remarks:        218321 64770 214451 64771
 remarks:        }
 remarks:        [65100-65535] GID - group id
 remarks:        {
@@ -7014,7 +7018,7 @@ mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         PITER-IX-MNT
 created:        2010-03-30T12:19:53Z
-last-modified:  2026-12-02T14:46:49Z
+last-modified:  2026-12-03T15:38:46Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
