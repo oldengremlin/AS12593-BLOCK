@@ -2070,6 +2070,8 @@ mp-import:      from AS34757 action pref=100; accept AS-SIBSET
 mp-export:      to AS34757 announce ANY
 import:         from AS34858 action pref=100; accept AS-ENERGY-RU
 export:         to AS34858 announce ANY
+import:         from AS210889 action pref=100; accept AS210889
+export:         to AS210889 announce ANY
 import:         from AS207347 action pref=100; accept AS207347
 export:         to AS207347 announce ANY
 import:         from AS42742 action pref=100; accept AS-INTERKAMSERVICE
@@ -3761,7 +3763,7 @@ import:         from AS50038 action pref=100; accept AS50038
 export:         to AS50038 announce ANY
 import:         from AS34352 action pref=100; accept AS-MCN
 export:         to AS34352 announce ANY
-import:         from AS31133 action pref=100; accept AS-MF-MGSM
+import:         from AS31133 action pref=95; accept AS-MF-MGSM
 export:         to AS31133 announce ANY
 import:         from AS50639 action pref=100; accept AS-ARSNET
 export:         to AS50639 announce ANY
@@ -6140,7 +6142,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-12-03T12:03:26Z
+last-modified:  2026-12-04T09:41:10Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -6157,6 +6159,7 @@ as-name:        SOVAM-AS PJSC "Vimpelcom"
 organisation:   ORG-ES15-RIPE
 org-name:       PJSC "Vimpelcom"
 country:        RU
+reg-nr:         1027700166636
 org-type:       LIR
 address:        Dummy address for ORG-ES15-RIPE
 e-mail:         unread@ripe.net

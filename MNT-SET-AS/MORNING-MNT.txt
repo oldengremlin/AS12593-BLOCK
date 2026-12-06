@@ -22,11 +22,12 @@ members:        AS58351
 members:        AS48699
 members:        AS52085
 members:        AS207353
+members:        AS51067
 tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         MORNING-MNT
 created:        2007-08-30T06:36:37Z
-last-modified:  2026-11-20T02:58:36Z
+last-modified:  2026-12-04T07:46:08Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -206,6 +207,8 @@ import:         from AS48699 accept AS48699
 import:         from AS52085 accept AS52085
 import:         from AS207353 accept AS207353
 mp-import:      afi ipv6.unicast from AS207353 accept AS207353;
+import:         from AS51067 accept AS51067
+mp-import:      afi ipv6.unicast from AS51067 accept AS51067;
 export:         to AS50439 announce ANY
 export:         to AS50427 announce ANY
 mp-export:      afi ipv6.unicast to AS50427 announce ANY;
@@ -220,6 +223,8 @@ export:         to AS48699 announce ANY
 export:         to AS52085 announce ANY
 export:         to AS207353 announce ANY
 mp-export:      afi ipv6.unicast to AS207353 announce ANY;
+export:         to AS51067 announce ANY
+mp-export:      afi ipv6.unicast to AS51067 announce ANY;
 remarks:
 remarks:
 remarks:        +-------------------------------------------------------------------------------+
@@ -276,6 +281,7 @@ remarks:        | 31257:5003 - Rutube (AS207353)
 remarks:        | 31257:5004 - Scorpion (AS209867)
 remarks:        | 31257:5005 - IE Dudin (AS58351)
 remarks:        | 31257:5006 - Datapool (AS48699)
+remarks:        | 31257:5007 - Sibinfosoft (AS51067)
 remarks:        | 31257:5009 - GTS (AS50439)
 remarks:        | 31257:5012 - KrasGMU (AS57438)
 remarks:        | 31257:5013 - Smotreshka (AS200976)
@@ -361,6 +367,7 @@ remarks:        | 31257:553X - Rutube (AS207353)
 remarks:        | 31257:554X - Scorpion (AS209867)
 remarks:        | 31257:555X - IE Dudin (AS58351)
 remarks:        | 31257:556X - Datapool (AS48699)
+remarks:        | 31257:557X - Sibinfosoft (AS51067)
 remarks:        | 31257:559X - GTS (AS50439)
 remarks:        | 31257:562X - KrasGMU (AS57438)
 remarks:        | 31257:563X - Smotreshka (AS200976)
@@ -392,7 +399,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MORNING-MNT
 created:        2004-03-31T12:46:47Z
-last-modified:  2026-11-20T02:59:25Z
+last-modified:  2026-12-04T07:45:39Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

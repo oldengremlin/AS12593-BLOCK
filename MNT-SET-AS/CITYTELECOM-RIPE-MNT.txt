@@ -738,7 +738,6 @@ remarks:        -=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
 members:        AS21030
 members:        AS47541
 members:        AS-ERTH
-members:        AS-GOOGLE
 members:        AS-LIFESTREAM
 members:        AS-MELBICOM
 members:        AS-SKYNET-SPB
@@ -747,7 +746,7 @@ admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 mnt-by:         CITYTELECOM-RIPE-MNT
 created:        2013-09-03T14:00:46Z
-last-modified:  2026-11-05T21:00:03Z
+last-modified:  2026-12-04T21:00:02Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -1918,9 +1917,6 @@ remarks:
 import:         from AS9049 action pref=50; accept AS-ERTH;
 export:         to AS9049 announce AS-CITYTELECOM AND NOT AS-CLOUD-IX-M;
 remarks:
-import:         from AS15169 action pref=50; accept AS-GOOGLE;
-export:         to AS15169 announce AS-CITYTELECOM AND NOT AS-CLOUD-IX-M;
-remarks:
 import:         from AS48234 action pref=50; accept AS-ILCA;
 export:         to AS48234 announce AS-CLOUD-IX-LOCAL;
 remarks:
@@ -2573,9 +2569,6 @@ remarks:
 mp-import:      afi ipv6.unicast from AS9049 action pref=50; accept AS-ERTH;
 mp-export:      afi ipv6.unicast to AS9049 announce any;
 remarks:
-mp-import:      afi ipv6.unicast from AS15169 action pref=50; accept AS-GOOGLE;
-mp-export:      afi ipv6.unicast to AS15169 announce any;
-remarks:
 mp-import:      afi ipv6.unicast from AS48234 action pref=50; accept AS48234;
 mp-export:      afi ipv6.unicast to AS48234 announce any;
 remarks:
@@ -2792,7 +2785,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         CITYTELECOM-RIPE-MNT
 notify:         registry@citytelecom.ru
 created:        2011-01-08T19:33:27Z
-last-modified:  2026-12-02T21:00:03Z
+last-modified:  2026-12-04T21:00:02Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

@@ -1307,9 +1307,6 @@ import:         from AS61280
 import:         from AS61308
                 action pref=100;
                 accept AS-SKYNETCOM
-import:         from AS61324
-                action pref=100;
-                accept AS61324
 import:         from AS61400
                 action pref=100;
                 accept AS-NETRACK
@@ -1382,6 +1379,9 @@ import:         from AS197482
 import:         from AS197719
                 action pref=100;
                 accept AS197719
+import:         from AS197793
+                action pref=100;
+                accept AS197793
 import:         from AS197826
                 action pref=100;
                 accept AS-SKYNET-MSK
@@ -2526,8 +2526,6 @@ export:         to AS61280
                 announce AS-MSKROUTESERVER
 export:         to AS61308
                 announce AS-MSKROUTESERVER
-export:         to AS61324
-                announce AS-MSKROUTESERVER
 export:         to AS61400
                 announce AS-MSKROUTESERVER
 export:         to AS61964
@@ -2575,6 +2573,8 @@ export:         to AS197394
 export:         to AS197482
                 announce AS-MSKROUTESERVER
 export:         to AS197719
+                announce AS-MSKROUTESERVER
+export:         to AS197793
                 announce AS-MSKROUTESERVER
 export:         to AS197826
                 announce AS-MSKROUTESERVER
@@ -2769,7 +2769,7 @@ export:         to AS216334
 export:         to AS266925
                 announce AS-MSKROUTESERVER
 created:        2002-09-10T12:10:00Z
-last-modified:  2026-12-02T13:40:42Z
+last-modified:  2026-12-04T09:40:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -2786,6 +2786,7 @@ as-name:        MSK-IX-RS Join-stock company "Internet Exchange"MSK-IX"
 organisation:   ORG-JCE1-RIPE
 org-name:       Join-stock company "Internet Exchange"MSK-IX"
 country:        RU
+reg-nr:         1087746785356
 org-type:       LIR
 address:        Dummy address for ORG-JCE1-RIPE
 e-mail:         unread@ripe.net
