@@ -57,13 +57,13 @@ remarks:        NOC: noc@as218569.net
 remarks:        Abuse: abuse@as218569.net
 remarks:
 remarks:        ------------------------------------------------------------
-remarks:        FREE IPv6 TRANSIT
+remarks:        FREE IPv4 AND IPv6 TRANSIT
 remarks:        ------------------------------------------------------------
 remarks:
-remarks:        We provide free IPv6 transit to networks that need it.
+remarks:        We provide free IPv4 and IPv6 transit to networks that need it.
 remarks:        Available in Amsterdam over supported tunnels or at participating IXPs.
 remarks:
-remarks:        Full IPv6 table or default route, RPKI validation and
+remarks:        Full table or default route, RPKI validation and
 remarks:        IRR filtering where configured, BGP communities for prepending and selective announcement,
 remarks:        BFD and RFC 9234 roles on request.
 remarks:
@@ -139,7 +139,7 @@ export:         to AS13335 announce AS218569:AS-PODRIL1AK2
 mp-import:      afi ipv6.unicast from AS13335 accept ANY
 mp-export:      afi ipv6.unicast to AS13335 announce AS218569:AS-PODRIL1AK2
 remarks:
-remarks:        AS215419 - Amsterdam
+remarks:        Karizanta LTD - Amsterdam
 import:         from AS215419 accept AS215419:AS-CUSTOMERS
 export:         to AS215419 announce AS218569:AS-PODRIL1AK2
 mp-import:      afi ipv6.unicast from AS215419 accept AS215419:AS-CUSTOMERS
@@ -155,7 +155,7 @@ remarks:        ============================================================
 remarks:        Downstreams
 remarks:        ============================================================
 remarks:
-remarks:        AS215593 - Amsterdam
+remarks:        Aria Jahangiri Far - Amsterdam
 mp-import:      afi ipv6.unicast from AS215593 accept ANY
 mp-export:      afi ipv6.unicast to AS215593 announce {::/0}
 remarks:
@@ -184,10 +184,6 @@ remarks:
 remarks:        EMIRASLAN EMIRASLANOV - EVIX, Amsterdam
 mp-import:      afi ipv6.unicast from AS219310 accept ANY
 mp-export:      afi ipv6.unicast to AS219310 announce ANY
-remarks:
-remarks:        LendNodes - Amsterdam
-mp-import:      afi ipv6.unicast from AS214079 accept ANY
-mp-export:      afi ipv6.unicast to AS214079 announce ANY
 remarks:
 remarks:        Nariman Mammadov - Amsterdam
 mp-import:      afi ipv6.unicast from AS218346 accept AS218346:AS-SERVERDUNYAM
@@ -269,7 +265,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PODRIL1AK2-MNT
 created:        2026-09-28T06:20:55Z
-last-modified:  2026-12-02T13:38:39Z
+last-modified:  2026-12-06T08:47:32Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
