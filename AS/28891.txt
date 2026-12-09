@@ -7,8 +7,8 @@ remarks:        || Uplinks
 remarks:        +-----------------------------------------------------------
 import:         from AS8359 action pref=40; accept ANY
 export:         to AS8359 announce AS-CITTEL
-import:         from AS57304 action pref=40; accept ANY
-export:         to AS57304 announce AS-CITTEL
+import:         from AS9002 action pref=40; accept ANY
+export:         to AS9002 announce AS-CITTEL
 import:         from AS29124 action pref=40; accept ANY
 export:         to AS29124 announce AS-CITTEL
 import:         from AS31133 action pref=40; accept ANY
@@ -18,7 +18,7 @@ remarks:        || Peers
 remarks:        +-----------------------------------------------------------
 import:         from AS8631 action pref=30; accept AS-MSKROUTESERVER
 export:         to AS8631 announce AS-CITTEL
-import:         from AS49869 action pref=30; accept AS-PITER-IX-MSK
+import:         from AS49869 action pref=30; accept as-piter-ix-msk
 export:         to AS49869 announce AS-CITTEL
 import:         from AS56931 action pref=30; accept AS-EURASIAPEERING_RS
 export:         to AS56931 announce AS-CITTEL
@@ -31,8 +31,8 @@ import:         from AS197273 action pref=10; accept AS197273
 export:         to AS197273 announce ANY
 import:         from AS201774 action pref=10; accept AS201774
 export:         to AS201774 announce ANY
-import:         from AS201974 action pref=10; accept AS201974
-export:         to AS201974 announce ANY
+import:         from AS207859 action pref=10; accept AS201974
+export:         to AS207859 announce ANY
 remarks:        +-----------------------------------------------------------
 remarks:        || MANAGEMENT COMMUNITIES
 remarks:        +-----------------------------------------------------------
@@ -43,6 +43,7 @@ remarks:        |       3    - Peers
 remarks:        |        00  - any peer
 remarks:        |        01  - MSK-IX
 remarks:        |        02  - Eurasia Peering
+remarks:        |        03  - PITER-IX
 remarks:        |       4    - Upstreams
 remarks:        |        01  - MTS
 remarks:        |        02  - MegaFon
@@ -63,14 +64,15 @@ remarks:        |         01  - CITTEL own networks
 remarks:        |         02  - CITTEL customers with BGP
 remarks:        |        1    - Peers
 remarks:        !         00  - any peer
-remarks:        |         01  - MSK-IX
-remarks:        |         02  - Eurasia Peering
+remarks:        |        01  - MSK-IX
+remarks:        |        02  - Eurasia Peering
+remarks:        |        03  - PITER-IX
 remarks:        |        2    - Upstreams
 remarks:        |         00  - any upstream
-remarks:        |         01  - MTS
-remarks:        |         02  - MegaFon
-remarks:        |         03  - Seven Sky
-remarks:        |         04  - ReTN.net
+remarks:        |        01  - MTS
+remarks:        |        02  - MegaFon
+remarks:        |        03  - Seven Sky
+remarks:        |        04  - ReTN.net
 remarks:        +===========================================================
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
@@ -78,7 +80,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         CITTEL-MNT
 created:        2003-03-27T15:10:53Z
-last-modified:  2024-02-12T13:41:18Z
+last-modified:  2026-12-07T09:07:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

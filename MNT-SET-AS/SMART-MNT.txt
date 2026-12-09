@@ -80,12 +80,14 @@ remarks:        Teal fox LLC
 members:        AS29509
 remarks:        OOO Savvis
 members:        AS218278
+remarks:        Data-center IMAQLIQ Ltd.
+members:        AS12555
 remarks:        +++++++
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 mnt-by:         SMART-MNT
 created:        2004-08-31T13:47:47Z
-last-modified:  2026-11-05T10:52:19Z
+last-modified:  2026-12-07T08:54:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -584,14 +586,6 @@ remarks:
 remarks:        ++ DIRECT PEERING ++
 remarks:        ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 remarks:
-remarks:        + GOOGLE LLC +
-remarks:        - IPv4 -
-import:         from AS15169 action community={31376:4}; pref=150; accept ANY
-export:         to AS15169 announce AS-SMART-C
-remarks:        - IPv6 -
-mp-import:      afi ipv6.unicast from AS15169 action community={31376:4}; pref=150; accept ANY
-mp-export:      afi ipv6.unicast to AS15169 announce AS-SMART-V6
-remarks:
 remarks:        + YANDEX +
 remarks:        - IPv4 -
 import:         from AS13238 action community={31376:4}; pref=150; accept AS-YANDEX
@@ -751,6 +745,10 @@ remarks:        + OOO Savvis +
 import:         from AS218278 action community={31376:3}; pref=100; accept AS218278
 export:         to AS218278 announce ANY
 remarks:
+remarks:        + Data-center IMAQLIQ LLC +
+import:         from AS12555 action community={31376:3}; pref=100; accept AS12555
+export:         to AS12555 announce ANY
+remarks:
 remarks:        ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
 remarks:
 org:            ORG-STC2-RIPE
@@ -761,7 +759,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         SMART-MNT
 notify:         lir-admin@smartspb.net
 created:        2004-04-28T10:54:21Z
-last-modified:  2026-11-05T10:54:17Z
+last-modified:  2026-12-07T08:56:52Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
