@@ -388,8 +388,6 @@ members:        AS3267:AS-CUSTOMERS
 members:        AS-RELARN
                 # from AS3327:
 members:        AS-CITICTEL-CPC-MSK-IX
-                # from AS5429:
-members:        AS-IIPNET-MSK-IX
                 # from AS5431:
 members:        AS-FGNET
                 # from AS5467:
@@ -822,8 +820,6 @@ members:        AS43728
 members:        AS43798
                 # from AS43832:
 members:        AS-NS5_RIPN_NET
-                # from AS43973:
-members:        AS-OSMP
                 # from AS44020:
 members:        AS-CLN
                 # from AS44030:
@@ -1344,6 +1340,8 @@ members:        AS-SKYTELECOM_TSK
 members:        AS-TEAM-HOST
                 # from AS203118:
 members:        AS203118:AS-EZERDI
+                # from AS203695:
+members:        AS203695
                 # from AS203747:
 members:        AS203747
                 # from AS204271:
@@ -1493,7 +1491,7 @@ remarks:        for more information on the MSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
 created:        2002-09-10T12:09:58Z
-last-modified:  2026-12-04T09:40:00Z
+last-modified:  2026-12-08T13:41:07Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -5378,9 +5376,6 @@ import:         from AS3316
 import:         from AS3327
                 action pref=100;
                 accept AS-CITICTEL-CPC-MSK-IX
-import:         from AS5429
-                action pref=100;
-                accept AS-IIPNET-MSK-IX
 import:         from AS5431
                 action pref=100;
                 accept AS-FGNET
@@ -6029,9 +6024,6 @@ import:         from AS43798
 import:         from AS43832
                 action pref=100;
                 accept AS-NS5_RIPN_NET
-import:         from AS43973
-                action pref=100;
-                accept AS-OSMP
 import:         from AS44020
                 action pref=100;
                 accept AS-CLN
@@ -6812,6 +6804,9 @@ import:         from AS202984
 import:         from AS203118
                 action pref=100;
                 accept AS203118:AS-EZERDI
+import:         from AS203695
+                action pref=100;
+                accept AS203695
 import:         from AS203747
                 action pref=100;
                 accept AS203747
@@ -7016,8 +7011,6 @@ export:         to AS3267
 export:         to AS3316
                 announce AS-MSKROUTESERVER
 export:         to AS3327
-                announce AS-MSKROUTESERVER
-export:         to AS5429
                 announce AS-MSKROUTESERVER
 export:         to AS5431
                 announce AS-MSKROUTESERVER
@@ -7450,8 +7443,6 @@ export:         to AS43728
 export:         to AS43798
                 announce AS-MSKROUTESERVER
 export:         to AS43832
-                announce AS-MSKROUTESERVER
-export:         to AS43973
                 announce AS-MSKROUTESERVER
 export:         to AS44020
                 announce AS-MSKROUTESERVER
@@ -7973,6 +7964,8 @@ export:         to AS202984
                 announce AS-MSKROUTESERVER
 export:         to AS203118
                 announce AS-MSKROUTESERVER
+export:         to AS203695
+                announce AS-MSKROUTESERVER
 export:         to AS203747
                 announce AS-MSKROUTESERVER
 export:         to AS204271
@@ -8100,7 +8093,7 @@ export:         to AS216334
 export:         to AS266925
                 announce AS-MSKROUTESERVER
 created:        2002-09-10T12:10:00Z
-last-modified:  2026-12-04T09:40:00Z
+last-modified:  2026-12-08T13:41:07Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

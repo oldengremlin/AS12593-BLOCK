@@ -80,6 +80,9 @@ export:         to AS26415 announce AS-SELECTEL-MSK
 remarks:        Fiord
 remarks:        https://lg.fiord.net/
 import:         from AS28917 accept AS-FIORD
+remarks:        Filanco
+import:         from AS29076 accept AS-CITYTELECOM
+export:         to AS29076 announce AS-SELECTEL
 export:         to AS28917 announce AS-SELECTEL-MSK
 remarks:        Megafon
 import:         from AS31133 accept AS-MF-MGSM
@@ -117,6 +120,9 @@ export:         to AS49869 announce AS-SELECTEL-MSK
 remarks:        W-IX
 import:         from AS50384 accept AS-W-IX
 export:         to AS50384 announce AS-SELECTEL-MSK
+remarks:        Ecotelecom
+import:         from AS50473 accept AS-ECO
+export:         to AS50473 announce AS-SELECTEL-MSK
 remarks:        TRANSROUTE
 import:         from AS50509 accept AS-TRANSROUTE
 export:         to AS50509 announce AS-SELECTEL-MSK
@@ -247,6 +253,7 @@ remarks:        102 Rascom / AS20764
 remarks:        103 Telia / AS1299
 remarks:        104 TTK / AS20485
 remarks:        105 Rostelecom / AS12389
+remarks:        159 Ecotelecom / AS50473
 remarks:        160 CRELCOM / AS6789
 remarks:        161 timernet.ru / AS47626
 remarks:        162 Yandex / AS13238
@@ -269,7 +276,7 @@ remarks:        179 Inetcom / AS35598
 remarks:        180 CloudFlare / AS13335
 remarks:        181 MSK-IX / AS8631
 remarks:        182 Data-IX / AS50952
-remarks:        183 Cloud-IX / AS29076
+remarks:        183 Filanco / AS29076
 remarks:        184 Fiord / AS28917
 remarks:        186 Beeline / AS3216
 remarks:        189 ER-Telecom / AS9049
@@ -289,7 +296,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-SELECTEL
 notify:         noc@selectel.ru
 created:        2017-10-16T13:23:55Z
-last-modified:  2026-12-01T10:22:20Z
+last-modified:  2026-12-08T19:02:22Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
