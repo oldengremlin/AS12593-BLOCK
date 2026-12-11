@@ -378,6 +378,7 @@ members:        AS-TMPK
 members:        AS216367:AS-FUSSELIG
 members:        AS197868
 members:        AS-INNETRA
+members:        AS34411:AS-NETWORK
 members:        AS47363
 members:        AS-QUARTZ
 members:        AS61433
@@ -592,7 +593,6 @@ members:        AS218500
 members:        AS57246
 members:        AS35278
 members:        AS-RECONN
-members:        AS-IMSYS
 members:        AS210447
 members:        AS203410:AS-COLOBIX
 members:        AS202585:AS-RODEO
@@ -602,7 +602,7 @@ mnt-by:         ru-piter-ix-1-mnt
 mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 created:        2022-02-09T23:05:11Z
-last-modified:  2026-12-03T14:24:21Z
+last-modified:  2026-12-09T12:11:19Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -736,7 +736,6 @@ members:        as-di-di
 members:        AS-PIRIXINET
 members:        AS35278
 members:        AS-RECONN
-members:        AS-IMSYS
 members:        AS210447
 tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
@@ -745,7 +744,7 @@ mnt-by:         ru-piter-ix-1-mnt
 mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 created:        2020-11-06T12:10:10Z
-last-modified:  2026-12-02T15:38:20Z
+last-modified:  2026-12-09T10:00:25Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -2771,8 +2770,6 @@ import:         from AS201825 action pref=100; accept  AS-RUSPHONE
 export:         to AS201825 announce as-piter-ix-helsinki
 import:         from AS48781 action pref=100; accept  AS-AVK-COM
 export:         to AS48781 announce as-piter-ix-helsinki
-import:         from AS29319 action pref=100; accept  AS-IMSYS
-export:         to AS29319 announce as-piter-ix-helsinki
 import:         from AS15673 action pref=100; accept  AS-TELESETI-PLUS
 export:         to AS15673 announce as-piter-ix-helsinki
 import:         from AS41601 action pref=100; accept  AS-OBLTELECOM
@@ -2997,8 +2994,6 @@ import:         from AS56534 action pref=100; accept AS-PIRIXINET
 export:         to AS56534 announce AS-PITER-IX-HELSINKI
 import:         from AS35278 action pref=100; accept AS35278
 export:         to AS35278 announce AS-PITER-IX-HELSINKI
-import:         from AS29319 action pref=100; accept  AS-IMSYS
-export:         to AS29319 announce as-piter-ix-helsinki
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 status:         ASSIGNED
@@ -3007,7 +3002,7 @@ mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         MNT-PIN
 created:        2020-10-08T08:51:37Z
-last-modified:  2026-11-11T00:20:11Z
+last-modified:  2026-12-09T10:02:14Z
 source:         RIPE
 sponsoring-org: ORG-PCL30-RIPE
 remarks:        ****************************
@@ -3060,6 +3055,8 @@ import:         from AS44254 action pref=100; accept AS44254
 export:         to AS44254 announce as-piter-ix-fra
 import:         from AS50509 action pref=100; accept AS-TRANSROUTE
 export:         to AS50509 announce as-piter-ix-fra
+import:         from AS34411 action pref=100; accept AS34411:AS-NETWORK
+export:         to AS34411 announce as-piter-ix-fra
 import:         from AS216367 action pref=100; accept AS216367:AS-FUSSELIG
 export:         to AS216367 announce as-piter-ix-fra
 import:         from AS58349 action pref=100; accept AS-INNETRA
@@ -3368,8 +3365,6 @@ import:         from AS35278 action pref=100; accept AS35278
 export:         to AS35278 announce as-piter-ix-fra
 import:         from AS12722 action pref=100; accept AS-RECONN
 export:         to AS12722 announce as-piter-ix-fra
-import:         from AS29319 action pref=100; accept AS-IMSYS
-export:         to AS29319 announce as-piter-ix-fra
 remarks:
 remarks:        ----- BGP Communities, etc. -----
 remarks:        -> see whois for AS50817
@@ -3381,7 +3376,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 created:        2022-02-09T08:46:05Z
-last-modified:  2026-12-03T14:24:41Z
+last-modified:  2026-12-09T12:11:50Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
