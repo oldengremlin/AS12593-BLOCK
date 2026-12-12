@@ -885,8 +885,6 @@ members:        AS-BISV
 members:        AS47618
                 # from AS47626:
 members:        AS-ARPNET61
-                # from AS47645:
-members:        AS-SET-STC-NET
                 # from AS47652:
 members:        AS47652
                 # from AS47655:
@@ -1047,6 +1045,8 @@ members:        AS-AVANTEL-SPB
 members:        AS-DI-DI
                 # from AS51218:
 members:        AS51218
+                # from AS51219:
+members:        AS51219:AS-K2int
                 # from AS51230:
 members:        AS-ROSINTEH
                 # from AS51297:
@@ -1492,7 +1492,7 @@ remarks:        for more information on the MSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
 created:        2002-09-10T12:09:58Z
-last-modified:  2026-12-08T13:41:07Z
+last-modified:  2026-12-10T09:41:47Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -6125,9 +6125,6 @@ import:         from AS47618
 import:         from AS47626
                 action pref=100;
                 accept AS-ARPNET61
-import:         from AS47645
-                action pref=100;
-                accept AS-SET-STC-NET
 import:         from AS47652
                 action pref=100;
                 accept AS47652
@@ -6368,6 +6365,9 @@ import:         from AS51200
 import:         from AS51218
                 action pref=100;
                 accept AS51218
+import:         from AS51219
+                action pref=100;
+                accept AS51219:AS-K2int
 import:         from AS51230
                 action pref=100;
                 accept AS-ROSINTEH
@@ -7513,8 +7513,6 @@ export:         to AS47618
                 announce AS-MSKROUTESERVER
 export:         to AS47626
                 announce AS-MSKROUTESERVER
-export:         to AS47645
-                announce AS-MSKROUTESERVER
 export:         to AS47652
                 announce AS-MSKROUTESERVER
 export:         to AS47655
@@ -7674,6 +7672,8 @@ export:         to AS51178
 export:         to AS51200
                 announce AS-MSKROUTESERVER
 export:         to AS51218
+                announce AS-MSKROUTESERVER
+export:         to AS51219
                 announce AS-MSKROUTESERVER
 export:         to AS51230
                 announce AS-MSKROUTESERVER
@@ -8098,7 +8098,7 @@ export:         to AS216334
 export:         to AS266925
                 announce AS-MSKROUTESERVER
 created:        2002-09-10T12:10:00Z
-last-modified:  2026-12-08T13:41:07Z
+last-modified:  2026-12-10T09:41:48Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
