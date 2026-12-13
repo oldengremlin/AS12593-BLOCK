@@ -225,6 +225,7 @@ members:        AS34836
 members:        AS34503
 members:        AS213810
 members:        AS59637
+members:        AS59693
 members:        AS-FORCELINE
 members:        AS-ROSINTEL
 members:        AS44391
@@ -342,6 +343,7 @@ members:        AS200847
 members:        AS31503
 members:        AS-MACOMNET
 members:        AS-COMITEN
+members:        AS-STARLNK
 members:        AS-STARTELECOMTEL
 members:        AS61305
 members:        AS49160
@@ -1739,7 +1741,7 @@ tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         AS3216-MNT
 created:        2009-09-08T09:31:23Z
-last-modified:  2026-12-08T05:35:03Z
+last-modified:  2026-12-11T09:27:58Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -3951,6 +3953,8 @@ import:         from AS6661 action pref=90; accept AS-PTLU
 export:         to AS6661 announce AS-SOVAM
 import:         from AS2818 action pref=90; accept AS-BBC
 export:         to AS2818 announce AS-SOVAM
+import:         from AS34602 action pref=100; accept AS-STARLNK
+export:         to AS34602 announce ANY
 import:         from AS34655 action pref=90; accept AS-DOCLER
 export:         to AS34655 announce AS-SOVAM
 import:         from AS4589 action pref=90; accept AS-EASYNET
@@ -4071,6 +4075,8 @@ import:         from AS42456 action pref=90; accept AS-CHMURTZ-DECIX
 export:         to AS42456 announce AS-SOVAM
 mp-import:      afi ipv6 from AS42456 action pref=90; accept AS-CHMURTZ-IPV6
 mp-export:      afi ipv6 to AS42456 announce AS-SOVAM-V6
+import:         from AS59693 action pref=100; accept AS59693
+export:         to AS59693 announce ANY
 import:         from AS8596 action pref=90; accept AS-HOTZE
 export:         to AS8596 announce AS-SOVAM
 mp-import:      afi ipv6 from AS8596 action pref=90; accept AS-HOTZE-V6
@@ -4139,8 +4145,10 @@ import:         from AS9002 action pref=87; accept AS-RETN^8-24
 export:         to AS9002 announce AS-SOVAM
 mp-import:      afi ipv6 from AS9002 action pref=87; accept AS-RETN6
 mp-export:      afi ipv6 to AS9002 announce AS-SOVAM-V6
-import:         from AS21859 action pref=87; accept AS-C3
-export:         to AS21859 announce AS-SOVAM
+import:         from AS21859 action pref=100; accept AS-ZENLAYER
+export:         to AS21859 announce ANY
+mp-import:      from AS21859 action pref=100; accept AS-ZENLAYER
+mp-export:      to AS21859 announce ANY
 import:         from AS45102 action pref=87; accept AS45102
 export:         to AS45102 announce AS-SOVAM
 import:         from AS8529 action pref=87; accept AS-OMANTEL
@@ -8580,8 +8588,6 @@ import:         from AS48709 action pref=100; accept AS48709
 export:         to AS48709 announce ANY
 import:         from AS56975 action pref=100; accept AS56975
 export:         to AS56975 announce ANY
-import:         from AS210033 action pref=100; accept AS-IMPULSTEL
-export:         to AS210033 announce ANY
 import:         from AS52091 action pref=100; accept AS-LEVEL-MSK
 export:         to AS52091 announce ANY
 mp-import:      from AS52091 action pref=100; accept AS52091
@@ -8592,8 +8598,6 @@ import:         from AS51520 action pref=100; accept AS-RH
 export:         to AS51520 announce AS-SOVAM
 mp-import:      afi ipv6 from AS51520 action pref=100; accept AS-RH
 mp-export:      afi ipv6 to AS51520 announce AS-SOVAM-V6
-mp-import:      afi ipv6 from AS210033 action pref=100; accept AS-IMPULSTEL
-mp-export:      afi ipv6 to AS210033 announce ANY
 import:         from AS52069 action pref=100; accept AS52069
 export:         to AS52069 announce ANY
 import:         from AS44725 action pref=100; accept AS-OCTOPUSNET
@@ -9858,7 +9862,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-12-08T05:34:02Z
+last-modified:  2026-12-11T11:26:46Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

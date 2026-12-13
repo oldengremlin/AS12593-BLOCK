@@ -34,13 +34,14 @@ members:        AS218240
 members:        AS219088
 members:        AS400992
 members:        AS61087:AS-DGTL
+members:        AS218858
 descr:          Selectel AS set
 tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         MNT-SELECTEL
 notify:         noc@selectel.ru
 created:        2014-10-24T12:01:14Z
-last-modified:  2026-11-02T07:34:45Z
+last-modified:  2026-12-11T13:33:59Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -94,13 +95,14 @@ members:        AS219021
 members:        AS218952
 members:        AS218765
 members:        AS199521
+members:        AS218858
 descr:          Selectel-MSK AS set
 tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         MNT-SELECTEL
 notify:         noc@selectel.ru
 created:        2017-12-14T10:15:55Z
-last-modified:  2026-11-30T15:53:18Z
+last-modified:  2026-12-11T13:34:16Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -422,6 +424,9 @@ export:         to AS61087 announce ANY
 remarks:        TATNET
 import:         from AS218240 accept AS218240
 export:         to AS218240 announce ANY
+remarks:        EvoScale Company Limited
+import:         from AS218858 accept AS218858
+export:         to AS218858 announce ANY
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 remarks:        ---------------------------------------------------------------
@@ -475,7 +480,7 @@ notify:         noc@selectel.ru
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-SELECTEL
 created:        2009-06-18T15:53:26Z
-last-modified:  2026-12-08T19:01:41Z
+last-modified:  2026-12-11T13:30:28Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -740,8 +745,11 @@ remarks:        AS-UNITEDNET
 import:         from AS39134 accept AS-UNITEDNET
 export:         to AS39134 announce ANY
 remarks:        OOO FK PULS
-import:         from AS199521 accept AS-UNITEDNET
+import:         from AS199521 accept AS199521
 export:         to AS199521 announce ANY
+remarks:        EvoScale Company Limited
+import:         from AS218858 accept AS218858
+export:         to AS218858 announce ANY
 remarks:        ---------------------------------------------------------------
 remarks:        ---------- BGP communities accepted from downstream: ----------
 remarks:        ---------------------------------------------------------------
@@ -802,7 +810,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-SELECTEL
 notify:         noc@selectel.ru
 created:        2017-10-16T13:23:55Z
-last-modified:  2026-12-08T19:02:22Z
+last-modified:  2026-12-11T13:29:39Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

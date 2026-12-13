@@ -1,6 +1,7 @@
 as-set:         AS-GLOBAL-NET
 descr:          Global v4 IPT Customers
 members:        AS50952
+members:        AS218023:AS-NETAURA
 members:        AS214697
 members:        AS199651:AS-CLOUDTRANSIT
 members:        AS49830
@@ -262,7 +263,7 @@ tech-c:         DUMY-RIPE
 mnt-by:         MNT-GLOBAL-NET
 mnt-by:         mnt-ag-globalnet-1
 created:        2008-08-19T12:40:08Z
-last-modified:  2026-12-09T06:31:04Z
+last-modified:  2026-12-11T13:16:36Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -275,6 +276,7 @@ remarks:        ****************************
 as-set:         AS-GLOBAL-NET-V6
 descr:          Global v6 IPT Customers
 members:        AS50952
+members:        AS218023:AS-NETAURA
 members:        AS214697
 members:        AS199651:AS-CLOUDTRANSIT
 members:        AS211027
@@ -386,7 +388,7 @@ tech-c:         DUMY-RIPE
 mnt-by:         MNT-GLOBAL-NET
 mnt-by:         mnt-ag-globalnet-1
 created:        2017-10-10T12:33:20Z
-last-modified:  2026-12-09T06:31:04Z
+last-modified:  2026-12-11T13:16:37Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -3451,6 +3453,7 @@ remarks:        202999 - 64734
 remarks:        219095 - 64735
 remarks:        203323 - 64736
 remarks:        207353 - 64731
+remarks:        199566 - 64737
 remarks:
 remarks:
 remarks:        -- Uplinks(technical usage)
@@ -4688,8 +4691,6 @@ import:         from AS48078   accept   AS48078:AS-DAGOTEL
 export:         to   AS48078   announce AS-DATAIX
 import:         from AS203747  accept   AS203747
 export:         to   AS203747  announce AS-DATAIX
-import:         from AS42216   accept   AS42216:AS-NETVISER
-export:         to   AS42216   announce AS-DATAIX
 import:         from AS58291   accept   AS-COLOCENTER
 export:         to   AS58291   announce AS-DATAIX
 import:         from AS196925  accept   AS-AZRT-AZ
@@ -5102,6 +5103,8 @@ import:         from AS203323  accept   AS203323:AS-OPENSENT
 export:         to   AS203323  announce AS-DATAIX
 import:         from AS207353  accept   AS207353
 export:         to   AS207353  announce AS-DATAIX
+import:         from AS199566  accept   AS199566:AS-DATAPASA
+export:         to   AS199566  announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS54994   accept   AS54994:AS-ALL
 mp-export:      afi ipv6.unicast to   AS54994   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS62014   accept   AS62014
@@ -6348,8 +6351,6 @@ mp-import:      afi ipv6.unicast from AS48078   accept   AS48078:AS-DAGOTEL
 mp-export:      afi ipv6.unicast to   AS48078   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS203747  accept   AS203747
 mp-export:      afi ipv6.unicast to   AS203747  announce AS-DATAIX
-mp-import:      afi ipv6.unicast from AS42216   accept   AS42216:AS-NETVISER
-mp-export:      afi ipv6.unicast to   AS42216   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS58291   accept   AS-COLOCENTER
 mp-export:      afi ipv6.unicast to   AS58291   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS196925  accept   AS-AZRT-AZ
@@ -6768,6 +6769,8 @@ mp-import:      afi ipv6.unicast from AS203323  accept   AS203323:AS-OPENSENT
 mp-export:      afi ipv6.unicast to   AS203323  announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS207353  accept   AS207353
 mp-export:      afi ipv6.unicast to   AS207353  announce AS-DATAIX
+mp-import:      afi ipv6.unicast from AS199566  accept   AS199566:AS-DATAPASA
+mp-export:      afi ipv6.unicast to   AS199566  announce AS-DATAIX
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 status:         ASSIGNED
@@ -6775,7 +6778,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PEERING-MNT
 mnt-by:         mnt-ag-globalnet-1
 created:        2010-04-29T11:00:51Z
-last-modified:  2026-12-04T14:01:57Z
+last-modified:  2026-12-11T06:31:19Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
