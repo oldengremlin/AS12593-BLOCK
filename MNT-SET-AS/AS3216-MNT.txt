@@ -473,6 +473,7 @@ members:        AS-WBT
 remarks:
 remarks:        Moscow and other regs Nets
 remarks:
+members:        AS206760
 members:        AS59840
 members:        AS-TESNET
 members:        AS-RTCLOUD-4
@@ -488,6 +489,7 @@ members:        AS-KOVROV
 members:        AS3335
 members:        AS215257
 members:        AS219081
+members:        AS219165
 members:        AS197420
 members:        AS206181
 members:        AS203597
@@ -1741,7 +1743,7 @@ tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         AS3216-MNT
 created:        2009-09-08T09:31:23Z
-last-modified:  2026-12-11T09:27:58Z
+last-modified:  2026-12-15T07:18:34Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -5544,6 +5546,8 @@ remarks:
 remarks:
 remarks:        Full-transit customers
 remarks:        ++
+import:         from AS206760 action pref=100; accept AS206760
+export:         to AS206760 announce {0.0.0.0/0}
 import:         from AS59840 action pref=100; accept AS59840
 export:         to AS59840 announce ANY
 import:         from AS9122 action pref=100; accept AS-TESNET
@@ -5592,6 +5596,8 @@ import:         from AS197420 action pref=100; accept AS197420
 export:         to AS197420 announce {0.0.0.0/0}
 import:         from AS219081 action pref=100; accept AS219081
 export:         to AS219081 announce ANY
+import:         from AS219165 action pref=100; accept AS219165
+export:         to AS219165 announce ANY
 import:         from AS206181 action pref=100; accept AS206181
 export:         to AS206181 announce ANY
 import:         from AS199668 action pref=100; accept AS199668:AS-BUREAU1440
@@ -9862,7 +9868,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-12-11T11:26:46Z
+last-modified:  2026-12-15T07:17:38Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
