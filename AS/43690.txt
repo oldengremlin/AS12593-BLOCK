@@ -267,6 +267,9 @@ import:         from AS201512
 import:         from AS204600
                 action pref=100;
                 accept AS204600
+import:         from AS205161
+                action pref=100;
+                accept AS205161
 import:         from AS205638
                 action pref=100;
                 accept AS205638
@@ -453,6 +456,8 @@ export:         to AS201512
                 announce AS-SPBROUTESERVER
 export:         to AS204600
                 announce AS-SPBROUTESERVER
+export:         to AS205161
+                announce AS-SPBROUTESERVER
 export:         to AS205638
                 announce AS-SPBROUTESERVER
 export:         to AS206295
@@ -472,7 +477,7 @@ export:         to AS215182
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RUIX-MNT
 created:        2007-09-13T13:39:57Z
-last-modified:  2026-12-01T14:04:58Z
+last-modified:  2026-12-16T14:04:21Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
