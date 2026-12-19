@@ -10,6 +10,7 @@ members:        AS205429
 members:        AS213316
 members:        AS-DELTA-DED-SET
 members:        AS-PINDC
+members:        AS-GELICON
 members:        AS-PIN
 remarks:        * AS41909 - PINVDS
 members:        AS-ROKSON
@@ -250,11 +251,12 @@ members:        AS-TRANCOM
 members:        AS50577
 members:        AS59653:AS-AOL
 members:        AS210357
+members:        AS48089
 remarks:        * * * * * * * * * * * * *
 members:        AS-TRANSROUTE-QUICKFIX
 members:        AS-TRANSROUTE-SPEC
 created:        2019-10-25T12:31:32Z
-last-modified:  2026-12-15T07:20:51Z
+last-modified:  2026-12-17T11:43:17Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -577,7 +579,7 @@ mnt-by:         TRANSROUTE-DAEMON-MNT
 mnt-by:         TRANSROUTE-MNT
 mnt-by:         TRSUPPORT-MNT
 created:        2022-07-06T08:20:35Z
-last-modified:  2026-11-20T05:54:39Z
+last-modified:  2026-12-17T10:03:21Z
 source:         RIPE
 members:        AS100
 members:        AS1001
@@ -9252,7 +9254,6 @@ members:        AS214204
 members:        AS214210
 members:        AS21422
 members:        AS214221
-members:        AS214223
 members:        AS214225
 members:        AS214227
 members:        AS214239
@@ -15013,6 +15014,12 @@ export:         to AS44975 announce ANY
 remarks:        * hometel *
 import:         from AS201624 accept AS201624
 export:         to AS201624 announce ANY
+remarks:        * tr_geliconii *
+import:         from AS198675 accept AS-GELICON
+export:         to AS198675 announce ANY
+remarks:        * tr_gelicon *
+import:         from AS35026 accept AS-GELICON
+export:         to AS35026 announce ANY
 remarks:        * rsmedia *
 import:         from AS197309 accept AS-RSMEDIA
 export:         to AS197309 announce ANY
@@ -15055,6 +15062,9 @@ export:         to AS59653 announce ANY
 remarks:        * shahb *
 import:         from AS210357 accept AS210357
 export:         to AS210357 announce ANY
+remarks:        * infanet *
+import:         from AS48089 accept AS48089
+export:         to AS48089 announce ANY
 remarks:        +==============================================================+
 remarks:        | Some BGP COMMUNITIES of Transroute |
 remarks:        +--------------------------------------------------------------+
@@ -15161,7 +15171,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         TRANSROUTE-MNT
 mnt-by:         TRSUPPORT-MNT
 created:        2019-10-22T14:34:02Z
-last-modified:  2026-12-15T07:22:45Z
+last-modified:  2026-12-17T11:51:58Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

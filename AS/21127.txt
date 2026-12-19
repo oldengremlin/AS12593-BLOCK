@@ -64,7 +64,6 @@ import:         from AS35711 action pref=110; accept AS35711;
 import:         from AS47651 action pref=110; accept AS47651;
 import:         from AS48032 action pref=110; accept AS48032 AS61407;
 import:         from AS9177 action pref=110; accept AS9177;
-import:         from AS8510 action pref=110; accept AS8510;
 import:         from AS47165 action pref=110; accept AS-OMKC-SET;
 import:         from AS48472 action pref=110; accept AS48472;
 import:         from AS29175 action pref=110; accept AS29175;
@@ -267,7 +266,6 @@ export:         to AS47651 announce ANY;
 export:         to AS31357 announce ANY;
 export:         to AS48032 announce ANY;
 export:         to AS9177 announce ANY;
-export:         to AS8510 announce ANY;
 export:         to AS47165 announce ANY;
 export:         to AS48472 announce ANY;
 export:         to AS29175 announce ANY;
@@ -434,8 +432,6 @@ remarks:
 remarks:        ---------------------------------------------------------
 remarks:        Customers
 remarks:        ---------------------------------------------------------
-mp-import:      afi ipv6.unicast from AS8510 action pref=110; accept AS8510
-mp-export:      afi ipv6.unicast to AS8510 announce ANY
 mp-import:      afi ipv6.unicast from AS47530 action pref=110; accept AS47530
 mp-export:      afi ipv6.unicast to AS47530 announce ANY
 mp-import:      afi ipv6.unicast from AS29072 action pref=110; accept AS29072
@@ -558,7 +554,7 @@ mnt-by:         TRANSTELECOM-MNT
 mnt-by:         ZSTTK-MNT
 notify:         noc@zsttk.ru
 created:        2002-08-01T05:43:11Z
-last-modified:  2025-07-22T04:24:06Z
+last-modified:  2026-12-17T12:39:14Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

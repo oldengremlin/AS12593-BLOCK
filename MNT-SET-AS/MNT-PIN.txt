@@ -503,6 +503,7 @@ members:        AS215503:AS-MORE-TELECOM
 members:        AS-LINKEYCLOUD
 members:        AS42149
 members:        AS42893
+members:        AS-HOST
 members:        AS44923
 members:        AS-ENTELE
 members:        AS47363
@@ -888,7 +889,6 @@ members:        AS-ATMOSPHERICA
 members:        AS61068:AS-SET
 members:        AS-UMLC
 members:        AS-BITERIKA
-members:        AS-MESHNET
 members:        AS48610:AS-OFORO
 members:        AS-LINK-NET
 members:        AS-OKBPROGRESS-SET
@@ -1010,7 +1010,7 @@ tech-c:         DUMY-RIPE
 mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 created:        2017-11-18T18:58:06Z
-last-modified:  2026-12-14T07:53:29Z
+last-modified:  2026-12-17T14:34:51Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -1275,6 +1275,7 @@ members:        AS-STOLICA
 members:        AS-RCPEERS
 members:        AS213576:AS-ALL
 members:        AS208992
+members:        AS-HOST
 members:        AS55285:AS-ALL
 members:        AS-SSERV-RU
 members:        AS49732
@@ -1690,7 +1691,6 @@ members:        AS44128
 members:        AS-1ANS
 members:        AS-IPNETPEERS-1
 members:        AS209141:AS-RUCUST
-members:        AS-MESHNET
 members:        AS199624:AS-DKTEL
 members:        AS-KTNETPEERS
 members:        AS48610:AS-OFORO
@@ -1841,7 +1841,7 @@ mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         PITER-IX-MNT
 created:        2023-08-15T18:17:57Z
-last-modified:  2026-12-15T07:25:36Z
+last-modified:  2026-12-17T14:34:15Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -3086,6 +3086,8 @@ import:         from AS50477 action pref=100; accept AS-SET-SVEN
 export:         to AS50477 announce as-piter-ix-msk
 import:         from AS50477 action pref=100; accept AS-SET-IPV6-SVEN
 export:         to AS50477 announce as-piter-ix-msk
+import:         from AS56766 action pref=100; accept AS-HOST
+export:         to AS56766 announce as-piter-ix-msk
 import:         from AS208673 action pref=100; accept AS208673
 export:         to AS208673 announce as-piter-ix-msk
 import:         from AS208992 action pref=100; accept AS208992
@@ -4074,7 +4076,7 @@ mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         MNT-PIN
 created:        2020-01-15T13:11:49Z
-last-modified:  2026-12-15T07:26:03Z
+last-modified:  2026-12-17T10:43:35Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -4144,6 +4146,8 @@ import:         from AS48995 action pref=100; accept AS48995
 export:         to AS48995 announce as-piter-ix
 import:         from AS60771 action pref=100; accept AS-COMITEN
 export:         to AS60771 announce as-piter-ix
+import:         from AS56766 action pref=100; accept AS-HOST
+export:         to AS56766 announce as-piter-ix
 import:         from AS39823 action pref=100; accept AS-COMPIC
 export:         to AS39823 announce as-piter-ix
 import:         from AS24663 action pref=100; accept AS-COMPLAT
@@ -5275,7 +5279,7 @@ mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         PITER-IX-MNT
 created:        2010-03-30T12:19:53Z
-last-modified:  2026-12-15T07:24:54Z
+last-modified:  2026-12-17T10:44:16Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -5603,6 +5607,8 @@ import:         from AS29226 action pref=100; accept AS-MASTERTEL
 export:         to AS29226 announce as-piter-ix-rov
 import:         from AS47747 action pref=100; accept AS-TMK
 export:         to AS47747 announce as-piter-ix-rov
+import:         from AS56766 action pref=100; accept AS-HOST
+export:         to AS56766 announce as-piter-ix-rov
 import:         from AS51341 action pref=100; accept AS-GSYST
 export:         to AS51341 announce as-piter-ix-rov
 import:         from AS203473 action pref=100; accept AS203473
@@ -5639,7 +5645,7 @@ mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 created:        2022-01-26T08:41:22Z
-last-modified:  2026-06-24T15:04:42Z
+last-modified:  2026-12-17T11:09:47Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
