@@ -10,18 +10,20 @@ import:         from AS48858 accept ANY
 mp-import:      afi ipv6.unicast from AS48858 accept ANY;
 import:         from AS3216 accept ANY
 mp-import:      afi ipv6.unicast from AS3216 accept ANY;
-import:         from AS8359 accept ANY
-mp-import:      afi ipv6.unicast from AS8359 accept ANY;
 export:         to AS13094 announce AS201786
+export:         to AS13094 announce AS51067
 mp-export:      afi ipv6.unicast to AS13094 announce AS201786;
 export:         to AS48858 announce AS201786
+export:         to AS48858 announce AS51067
 mp-export:      afi ipv6.unicast to AS48858 announce AS201786;
 export:         to AS31257 announce AS201786
+export:         to AS31257 announce AS51067
 mp-export:      afi ipv6.unicast to AS31257 announce AS201786;
 export:         to AS3216 announce AS201786
+export:         to AS3216 announce AS51067
 mp-export:      afi ipv6.unicast to AS3216 announce AS201786;
-export:         to AS8359 announce AS201786
-mp-export:      afi ipv6.unicast to AS8359 announce AS201786;
+import:         from AS51067 accept AS51067
+export:         to AS51067 announce ANY
 remarks:
 remarks:        +-------------------------------------------------------------------------------+
 remarks:        | Communities for prefix classification (Intro)
@@ -62,7 +64,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-COMLINESU
 created:        2014-07-14T11:45:48Z
-last-modified:  2026-10-09T06:20:47Z
+last-modified:  2026-12-18T10:07:17Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

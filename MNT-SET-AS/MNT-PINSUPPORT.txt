@@ -1300,13 +1300,14 @@ members:        AS-RECONN
 members:        AS210447
 members:        AS203410:AS-COLOBIX
 members:        AS202585:AS-RODEO
+members:        AS-SOVAM
 tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         ru-piter-ix-1-mnt
 mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 created:        2022-02-09T23:05:11Z
-last-modified:  2026-12-17T14:33:55Z
+last-modified:  2026-12-18T05:28:17Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -4488,6 +4489,8 @@ import:         from AS35278 action pref=100; accept AS35278
 export:         to AS35278 announce as-piter-ix-fra
 import:         from AS12722 action pref=100; accept AS-RECONN
 export:         to AS12722 announce as-piter-ix-fra
+import:         from AS3216 action pref=100; accept AS-SOVAM
+export:         to AS3216 announce as-piter-ix-fra
 remarks:
 remarks:        ----- BGP Communities, etc. -----
 remarks:        -> see whois for AS50817
@@ -4499,7 +4502,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PITER-IX-MNT
 mnt-by:         MNT-PINSUPPORT
 created:        2022-02-09T08:46:05Z
-last-modified:  2026-12-14T07:52:14Z
+last-modified:  2026-12-18T05:30:27Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -6897,6 +6900,8 @@ import:         from AS210079 action pref=100; accept AS210079
 export:         to AS210079 announce as-piter-ix
 import:         from AS49581 action pref=100; accept AS-TUBE
 export:         to AS49581 announce as-piter-ix
+import:         from AS204297 action pref=100; accept AS204297
+export:         to AS204297 announce as-piter-ix
 remarks:
 remarks:        --------------- PiterIXPs ASNs --------------
 remarks:        spb 50817 msk 49869 rnd 59539 hls 39607
@@ -6922,7 +6927,7 @@ remarks:        196949 64524 201746 64541 205717 64558
 remarks:        197140 64525 201776 64542 205998 64559
 remarks:        197309 64526 202306 64543 206804 64560
 remarks:        197888 64527 202933 64544 207056 64561
-remarks:        198354 64528 202976 64545 64562
+remarks:        198354 64528 210552 64545 204297 64562
 remarks:        198367 64529 203004 64546 207911 64563
 remarks:        198580 64530 203339 64547 208056 64564
 remarks:        198610 64531 203387 64548 208415 64565
@@ -7038,7 +7043,7 @@ mnt-by:         MNT-PIN
 mnt-by:         MNT-PINSUPPORT
 mnt-by:         PITER-IX-MNT
 created:        2010-03-30T12:19:53Z
-last-modified:  2026-12-17T10:44:16Z
+last-modified:  2026-12-18T12:17:07Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

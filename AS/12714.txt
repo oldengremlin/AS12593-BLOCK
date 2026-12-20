@@ -9,13 +9,6 @@ remarks:        =========
 remarks:        --- Megafon ---
 import:         from AS31133 action pref=200; accept ANY
 export:         to AS31133 announce AS-TI^+
-remarks:        ----------------------------
-remarks:        === Megafon-IX ===
-import:         from AS31133 action pref=400; accept AS-MF-IX
-export:         to AS31133 announce AS-TI^+
-remarks:        ===========
-remarks:        Downstreams ( Customers V6 )
-remarks:        ===========
 remarks:        ===========
 remarks:        Downstreams ( Customers )
 remarks:        ===========
@@ -147,13 +140,7 @@ remarks:        0 - the whole world
 remarks:        1 - all customers
 remarks:        2 - all upstreams
 remarks:        3 - all peers
-remarks:        11 - Megafon-ix
 remarks:        ==================
-remarks:        Valid peers <ASN>:
-remarks:        ==================
-remarks:        ==========================
-remarks:        Valid europen peers <ASN>:
-remarks:        ==========================
 remarks:        ------------------------
 remarks:        Local preference control
 remarks:        ------------------------
@@ -199,8 +186,6 @@ remarks:        All other or src net:or src net communities are passed intact.
 remarks:        None of own communities are accepted to peers/upstreams
 remarks:        We do accept MED attribute.
 remarks:        ==========================================================
-remarks:        Public looking glass: https://lg.ti.ru
-remarks:        ==========================================================
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 notify:         ripe-notify@ti.ru
@@ -211,7 +196,7 @@ mnt-by:         MEGAFON-RIPE-MNT
 mnt-by:         TI-NOC-MNT
 mnt-by:         TI-MNT
 created:        2002-07-18T12:38:14Z
-last-modified:  2026-11-24T14:17:03Z
+last-modified:  2026-12-18T11:24:49Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
