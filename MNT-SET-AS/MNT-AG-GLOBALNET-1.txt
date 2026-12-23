@@ -112,7 +112,6 @@ members:        AS-AVTODOR
 members:        AS-LUGANET
 members:        AS207168:AS-BTTELECOM
 members:        AS47122:AS-CYBERFIRST
-members:        AS201097
 members:        AS-MOTIV
 members:        AS-SMART-C
 members:        AS42291:AS-ISTRANET
@@ -264,7 +263,7 @@ tech-c:         DUMY-RIPE
 mnt-by:         MNT-GLOBAL-NET
 mnt-by:         mnt-ag-globalnet-1
 created:        2008-08-19T12:40:08Z
-last-modified:  2026-12-16T06:31:14Z
+last-modified:  2026-12-21T14:02:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -319,7 +318,6 @@ members:        AS-ITSOFT
 members:        AS-NETFORT
 members:        AS-RNET
 members:        AS-MOTIV
-members:        AS201097
 members:        AS60212
 members:        AS-SVOLS
 members:        AS-TVIPMEDIA
@@ -384,12 +382,13 @@ members:        AS216139:AS-IRONHOST
 members:        AS216334:AS-NHT
 members:        AS5495
 members:        AS-MOSLINE
+members:        AS201097:AS-MDLD
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 mnt-by:         MNT-GLOBAL-NET
 mnt-by:         mnt-ag-globalnet-1
 created:        2017-10-10T12:33:20Z
-last-modified:  2026-12-14T06:31:03Z
+last-modified:  2026-12-21T14:02:02Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -969,8 +968,6 @@ import:         from AS57363   accept   AS-CDNVIDEO
 export:         to   AS57363   announce ANY
 import:         from AS57073   accept   AS57073:AS-WILDBERRIES
 export:         to   AS57073   announce ANY
-import:         from AS201097  accept   AS201097
-export:         to   AS201097  announce ANY
 import:         from AS205717  accept   AS-DENGA
 export:         to   AS205717  announce ANY
 import:         from AS31444   accept   AS-SEANET
@@ -1379,7 +1376,7 @@ mp-import:      afi ipv6.unicast from AS57363   accept   AS-CDNVIDEO
 mp-export:      afi ipv6.unicast to   AS57363   announce ANY
 mp-import:      afi ipv6.unicast from AS57073   accept   AS57073:AS-WILDBERRIES
 mp-export:      afi ipv6.unicast to   AS57073   announce ANY
-mp-import:      afi ipv6.unicast from AS201097  accept   AS201097
+mp-import:      afi ipv6.unicast from AS201097  accept   AS201097:AS-MDLD
 mp-export:      afi ipv6.unicast to   AS201097  announce ANY
 mp-import:      afi ipv6.unicast from AS34832   accept   AS-NOVOSYSTEM
 mp-export:      afi ipv6.unicast to   AS34832   announce ANY
@@ -2944,7 +2941,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-GLOBAL-NET
 mnt-by:         mnt-ag-globalnet-1
 created:        2004-05-28T15:16:04Z
-last-modified:  2026-12-16T06:31:13Z
+last-modified:  2026-12-21T14:02:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -5004,7 +5001,7 @@ import:         from AS219121  accept   AS219121:AS-CLOUFINITY
 export:         to   AS219121  announce AS-DATAIX
 import:         from AS154320  accept   AS154320:AS-ARRIGA-CDN
 export:         to   AS154320  announce AS-DATAIX
-import:         from AS201097  accept   AS201097
+import:         from AS201097  accept   AS201097:AS-MDLD
 export:         to   AS201097  announce AS-DATAIX
 import:         from AS51032   accept   AS-NEVOD
 export:         to   AS51032   announce AS-DATAIX
@@ -5112,6 +5109,8 @@ import:         from AS51722   accept   AS51722:AS-PIXOOF
 export:         to   AS51722   announce AS-DATAIX
 import:         from AS61971   accept   AS61971
 export:         to   AS61971   announce AS-DATAIX
+import:         from AS43972   accept   AS43972
+export:         to   AS43972   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS54994   accept   AS54994:AS-ALL
 mp-export:      afi ipv6.unicast to   AS54994   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS62014   accept   AS62014
@@ -6674,7 +6673,7 @@ mp-import:      afi ipv6.unicast from AS219121  accept   AS219121:AS-CLOUFINITY
 mp-export:      afi ipv6.unicast to   AS219121  announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS154320  accept   AS154320:AS-ARRIGA-CDN
 mp-export:      afi ipv6.unicast to   AS154320  announce AS-DATAIX
-mp-import:      afi ipv6.unicast from AS201097  accept   AS201097
+mp-import:      afi ipv6.unicast from AS201097  accept   AS201097:AS-MDLD
 mp-export:      afi ipv6.unicast to   AS201097  announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS51032   accept   AS-NEVOD
 mp-export:      afi ipv6.unicast to   AS51032   announce AS-DATAIX
@@ -6782,6 +6781,8 @@ mp-import:      afi ipv6.unicast from AS51722   accept   AS51722:AS-PIXOOF
 mp-export:      afi ipv6.unicast to   AS51722   announce AS-DATAIX
 mp-import:      afi ipv6.unicast from AS61971   accept   AS61971
 mp-export:      afi ipv6.unicast to   AS61971   announce AS-DATAIX
+mp-import:      afi ipv6.unicast from AS43972   accept   AS43972
+mp-export:      afi ipv6.unicast to   AS43972   announce AS-DATAIX
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 status:         ASSIGNED
@@ -6789,7 +6790,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         PEERING-MNT
 mnt-by:         mnt-ag-globalnet-1
 created:        2010-04-29T11:00:51Z
-last-modified:  2026-12-18T14:02:03Z
+last-modified:  2026-12-21T14:01:59Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

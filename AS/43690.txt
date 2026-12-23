@@ -48,6 +48,9 @@ import:         from AS8492
 import:         from AS8674
                 action pref=100;
                 accept AS-NETNOD-ANYCAST
+import:         from AS8774
+                action pref=100;
+                accept AS-ETYPE
 import:         from AS8985
                 action pref=100;
                 accept AS-MSK-IX-SERVICES
@@ -310,6 +313,8 @@ export:         to AS8492
                 announce AS-SPBROUTESERVER
 export:         to AS8674
                 announce AS-SPBROUTESERVER
+export:         to AS8774
+                announce AS-SPBROUTESERVER
 export:         to AS8985
                 announce AS-SPBROUTESERVER
 export:         to AS9049
@@ -477,7 +482,7 @@ export:         to AS215182
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RUIX-MNT
 created:        2007-09-13T13:39:57Z
-last-modified:  2026-12-16T14:04:21Z
+last-modified:  2026-12-21T14:05:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
