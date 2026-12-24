@@ -2149,9 +2149,8 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         lidertelecom-mnt
 mnt-by:         parallel66-mnt
 created:        2014-08-04T07:50:27Z
-last-modified:  2026-07-30T06:24:05Z
+last-modified:  2026-12-22T05:16:30Z
 source:         RIPE
-sponsoring-org: ORG-ATLL2-RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
 remarks:        * Please note that all data that is generally regarded as personal
@@ -5060,7 +5059,7 @@ as-name:        SVOLS-AS
 org:            ORG-ZL74-RIPE
 remarks:        ======Uplinks======
 remarks:        -----------Global Network Management Inc (DATA-IX)-----------
-import:         from AS50952 action pref=140; accept ANY
+import:         from AS50952 action pref=140; accept AS-DATAIX
 export:         to AS50952 announce AS-SVOLS
 remarks:        -----------TRANSTELECOM-----------
 import:         from AS20485 action pref=125; accept ANY
@@ -5214,9 +5213,9 @@ remarks:        ====================================================
 remarks:        1. Common, prepending to all upstreams:
 remarks:        51028:5000X, where
 remarks:        0 < X < 6 - prepend X times 51028 to all upstreams
-remarks:        2. Specific, prepending to upstream NN
+remarks:        2. Specific, prepending to BGP neighbor NN
 remarks:        51028:60NNX, where:
-remarks:        NN - upstream
+remarks:        NN - BGP neighbor
 remarks:        00 - CLOUD-IX
 remarks:        01 - Fiord
 remarks:        02 - Rostelecom
@@ -5226,6 +5225,12 @@ remarks:        05 - Inetcom
 remarks:        06 - GlobalNet
 remarks:        07 - Transtelecom
 remarks:        08 - Piter-IX (MSK and SPB)
+remarks:        09 - GLOBAL-IX
+remarks:        10 - EKT-IX
+remarks:        11 - NSK-IX
+remarks:        12 - BAIKAL-IX
+remarks:        13 - SEA-IX
+remarks:        14 - Yandex
 remarks:        X - Action
 remarks:        X = 0 - do not announce
 remarks:        0 < X < 6 - prepend X times 51028
@@ -5265,7 +5270,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         LIDERTELECOM-mnt
 mnt-by:         SVOLS-MNT
 created:        2010-05-19T10:19:23Z
-last-modified:  2026-12-03T09:21:48Z
+last-modified:  2026-12-22T11:36:40Z
 source:         RIPE
 sponsoring-org: ORG-LL38-RIPE
 remarks:        ****************************

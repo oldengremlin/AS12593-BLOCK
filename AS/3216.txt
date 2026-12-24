@@ -2042,6 +2042,10 @@ import:         from AS200121 action pref=100; accept AS200121
 export:         to AS200121 announce ANY
 import:         from AS42745 action pref=100; accept AS-SAFEVALUE-SET
 export:         to AS42745 announce ANY
+import:         from AS42745 action pref=100; accept AS42745:AS-DOWNSTREAM
+export:         to AS42745 announce ANY
+mp-import:      from AS42745 action pref=100; accept AS42745:AS-DOWNSTREAM-V6
+mp-export:      to AS42745 announce ANY
 import:         from AS50254 action pref=100; accept AS-SKY-EN
 export:         to AS50254 announce ANY
 import:         from AS207384 action pref=100; accept AS207384
@@ -6156,7 +6160,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-12-21T10:08:16Z
+last-modified:  2026-12-22T08:56:43Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

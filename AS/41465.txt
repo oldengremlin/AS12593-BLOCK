@@ -2,6 +2,7 @@ aut-num:        AS41465
 as-name:        VGT_RU
 export:         to AS15500 announce AS41465;
 import:         from AS15500 action pref=100; accept ANY
+export:         to AS12389 announce AS39323
 export:         to AS12389 announce AS41465
 import:         from AS12389 action pref=100; accept ANY
 import:         from AS8342 action pref=100; accept ANY
@@ -12,8 +13,9 @@ import:         from AS20485 action pref=120; accept ANY
 export:         to AS20485 announce AS41465
 import:         from AS3216 action pref=120; accept ANY
 export:         to AS3216 announce AS41465
-import:         from AS39323 action pref=100; accept ANY
-export:         to AS39323 announce AS41465
+export:         to AS3216 announce AS39323
+import:         from AS39323 action pref=100; accept AS39323
+export:         to AS39323 announce ANY
 org:            ORG-LLCV3-RIPE
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
@@ -21,7 +23,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         VGT_RU-MNT
 created:        2006-08-25T13:03:46Z
-last-modified:  2026-12-21T10:25:13Z
+last-modified:  2026-12-22T11:16:07Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
