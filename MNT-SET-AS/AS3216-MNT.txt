@@ -684,6 +684,7 @@ members:        AS199726
 members:        AS-SMSL
 members:        AS212206
 members:        AS49648
+members:        AS218361:AS-SPECTR
 members:        AS197793
 members:        AS41217
 members:        AS44039
@@ -1749,7 +1750,7 @@ tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         AS3216-MNT
 created:        2009-09-08T09:31:23Z
-last-modified:  2026-12-23T11:36:49Z
+last-modified:  2026-12-24T07:43:44Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -5435,6 +5436,15 @@ remarks:        endof(GNM-IX)
 remarks:
 remarks:
 remarks:
+remarks:        Peering at PITER-IX
+remarks:
+import:         from AS48193 action pref=87; accept AS-PITER-IX-FRA
+export:         to AS48193 announce AS-SOVAM
+remarks:
+remarks:        endof(PITER-IX)
+remarks:
+remarks:
+remarks:
 remarks:        private peering in Amsterdam
 remarks:
 import:         from AS3356 action pref=77; accept ANY
@@ -6203,6 +6213,8 @@ import:         from AS212206 action pref=100; accept AS212206
 export:         to AS212206 announce ANY
 import:         from AS49648 action pref=100; accept AS49648
 export:         to AS49648 announce {0.0.0.0/0}
+import:         from AS218361 action pref=100; accept AS218361:AS-SPECTR
+export:         to AS218361 announce {0.0.0.0/0}
 import:         from AS58347 action pref=100; accept AS58347
 export:         to AS58347 announce {0.0.0.0/0}
 import:         from AS39493 action pref=100; accept AS-KSTV
@@ -9410,6 +9422,7 @@ remarks:        3216:512x When advertising to any AMS-IX peer...
 remarks:        3216:513x When advertising to any Equinix Ashrburn peer...
 remarks:        3216:514x When advertising to any Netnod Stockholm peer...
 remarks:        3216:570x When advertising to DATAIX (EU) peers...
+remarks:        3216:571x When advertising to PITER-IX (EU) peers...
 remarks:        3216:573x When advertising to any JPNAP Tokyo peer...
 remarks:        3216:574x When advertising to any Equinix Hong Kong peer...
 remarks:        3216:575x When advertising to any HKIX peer...
@@ -9602,6 +9615,7 @@ remarks:        3216:3103 AMS-IX
 remarks:        3216:3104 Equinix Ashburn
 remarks:        3216:3105 Netnod (Stockholm)
 remarks:        3216:3114 DATAIX (EU) peering
+remarks:        3216:3115 PITER-IX (EU) peering
 remarks:        3216:3117 JPNAP Tokyo
 remarks:        3216:3118 Equinix Hong Kong
 remarks:        3216:3119 HKIX (Hong Kong)
@@ -9888,7 +9902,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-12-23T11:36:27Z
+last-modified:  2026-12-24T17:32:20Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
