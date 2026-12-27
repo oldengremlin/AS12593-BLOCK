@@ -422,6 +422,8 @@ import:         from  AS47122 action pref=100; accept   AS47122:AS-CYBERFIRST
 export:         to    AS47122                  announce ANY
 import:         from  AS47156 action pref=100; accept   AS47156
 export:         to    AS47156                  announce ANY
+import:         from  AS47211 action pref=100; accept   AS-KOLPINONET
+export:         to    AS47211                  announce ANY
 import:         from  AS47440 action pref=100; accept   AS-BST
 export:         to    AS47440                  announce ANY
 import:         from  AS47478 action pref=100; accept   AS-MSTN
@@ -852,8 +854,6 @@ import:         from AS200473 action pref=100; accept   AS200473
 export:         to   AS200473                  announce ANY
 import:         from AS200487 action pref=100; accept   AS200487
 export:         to   AS200487                  announce ANY
-import:         from AS200563 action pref=100; accept   AS200563
-export:         to   AS200563                  announce ANY
 import:         from AS200847 action pref=100; accept   AS200847:AS-MOBILECARD
 export:         to   AS200847                  announce ANY
 import:         from AS200976 action pref=100; accept   AS-LIFESTREAM
@@ -1096,6 +1096,8 @@ import:         from AS218240 action pref=100; accept   AS218240:AS-TATNET
 export:         to   AS218240                  announce ANY
 import:         from AS218256 action pref=100; accept   AS218256
 export:         to   AS218256                  announce ANY
+import:         from AS218363 action pref=100; accept   AS218363
+export:         to   AS218363                  announce ANY
 import:         from AS218738 action pref=100; accept   AS218738
 export:         to   AS218738                  announce ANY
 import:         from AS218884 action pref=100; accept   AS218884:AS-DSTEP-NET
@@ -1375,6 +1377,8 @@ mp-import:      afi ipv6.unicast from  AS45029 action pref=100; accept   AS-NS9_
 mp-export:      afi ipv6.unicast to    AS45029                  announce ANY
 mp-import:      afi ipv6.unicast from  AS47156 action pref=100; accept   AS47156
 mp-export:      afi ipv6.unicast to    AS47156                  announce ANY
+mp-import:      afi ipv6.unicast from  AS47211 action pref=100; accept   AS-KOLPINONET
+mp-export:      afi ipv6.unicast to    AS47211                  announce ANY
 mp-import:      afi ipv6.unicast from  AS47440 action pref=100; accept   AS-BST
 mp-export:      afi ipv6.unicast to    AS47440                  announce ANY
 mp-import:      afi ipv6.unicast from  AS47478 action pref=100; accept   AS-MSTN
@@ -1601,8 +1605,6 @@ mp-import:      afi ipv6.unicast from AS200350 action pref=100; accept   AS-YACL
 mp-export:      afi ipv6.unicast to   AS200350                  announce ANY
 mp-import:      afi ipv6.unicast from AS200487 action pref=100; accept   AS200487
 mp-export:      afi ipv6.unicast to   AS200487                  announce ANY
-mp-import:      afi ipv6.unicast from AS200563 action pref=100; accept   AS200563
-mp-export:      afi ipv6.unicast to   AS200563                  announce ANY
 mp-import:      afi ipv6.unicast from AS201193 action pref=100; accept   AS201193
 mp-export:      afi ipv6.unicast to   AS201193                  announce ANY
 mp-import:      afi ipv6.unicast from AS201511 action pref=100; accept   AS201511
@@ -1693,6 +1695,8 @@ mp-import:      afi ipv6.unicast from AS216365 action pref=100; accept   AS21636
 mp-export:      afi ipv6.unicast to   AS216365                  announce ANY
 mp-import:      afi ipv6.unicast from AS218240 action pref=100; accept   AS218240:AS-TATNET
 mp-export:      afi ipv6.unicast to   AS218240                  announce ANY
+mp-import:      afi ipv6.unicast from AS218363 action pref=100; accept   AS218363
+mp-export:      afi ipv6.unicast to   AS218363                  announce ANY
 mp-import:      afi ipv6.unicast from AS218884 action pref=100; accept   AS218884:AS-DSTEP-NET
 mp-export:      afi ipv6.unicast to   AS218884                  announce ANY
 mp-import:      afi ipv6.unicast from AS219095 action pref=100; accept   AS219095
@@ -1726,7 +1730,7 @@ mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-RETNRU
 notify:         mntrdb@retn.ru
 created:        2022-10-25T12:28:34Z
-last-modified:  2026-12-24T19:59:08Z
+last-modified:  2026-12-25T19:59:08Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

@@ -172,6 +172,9 @@ import:         from AS51178
 import:         from AS56707
                 action pref=100;
                 accept AS56707
+import:         from AS56720
+                action pref=100;
+                accept AS56720
 import:         from AS57277
                 action pref=100;
                 accept AS-BAIKAL-IX-TRANSIT
@@ -339,6 +342,8 @@ export:         to AS51178
                 announce AS-NSKROUTESERVER
 export:         to AS56707
                 announce AS-NSKROUTESERVER
+export:         to AS56720
+                announce AS-NSKROUTESERVER
 export:         to AS57277
                 announce AS-NSKROUTESERVER
 export:         to AS57494
@@ -396,7 +401,7 @@ remarks:        for more information on the NSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
 created:        2007-02-16T08:08:53Z
-last-modified:  2026-12-01T05:40:43Z
+last-modified:  2026-12-25T05:41:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

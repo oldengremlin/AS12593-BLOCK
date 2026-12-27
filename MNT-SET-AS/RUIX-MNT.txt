@@ -1663,6 +1663,8 @@ members:        AS-SVOLS
 members:        AS-AVANTEL-SPB
                 # from AS56707:
 members:        AS56707
+                # from AS56720:
+members:        AS56720
                 # from AS57277:
 members:        AS-BAIKAL-IX-TRANSIT
                 # from AS57494:
@@ -1724,7 +1726,7 @@ remarks:        for more information on the NSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
 created:        2007-02-26T17:18:56Z
-last-modified:  2026-12-01T05:40:42Z
+last-modified:  2026-12-25T05:41:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -1831,6 +1833,8 @@ members:        AS201119
 members:        AS201512
                 # from AS204720:
 members:        AS-CDNETWORKSRU
+                # from AS209393:
+members:        AS209393
                 # from AS210756:
 members:        AS-EDGECENTER
 remarks:        * -------------------------------------------------------------
@@ -1854,9 +1858,8 @@ remarks:        * -------------------------------------------------------------
 tech-c:         DUMY-RIPE
 admin-c:        DUMY-RIPE
 mnt-by:         RUIX-MNT
-notify:         noc-ip@msk-ix.ru
 created:        2008-10-27T12:33:38Z
-last-modified:  2026-07-21T14:37:45Z
+last-modified:  2026-12-25T09:56:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -3191,6 +3194,9 @@ import:         from AS51178
 import:         from AS56707
                 action pref=100;
                 accept AS56707
+import:         from AS56720
+                action pref=100;
+                accept AS56720
 import:         from AS57277
                 action pref=100;
                 accept AS-BAIKAL-IX-TRANSIT
@@ -3358,6 +3364,8 @@ export:         to AS51178
                 announce AS-NSKROUTESERVER
 export:         to AS56707
                 announce AS-NSKROUTESERVER
+export:         to AS56720
+                announce AS-NSKROUTESERVER
 export:         to AS57277
                 announce AS-NSKROUTESERVER
 export:         to AS57494
@@ -3415,7 +3423,7 @@ remarks:        for more information on the NSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
 created:        2007-02-16T08:08:53Z
-last-modified:  2026-12-01T05:40:43Z
+last-modified:  2026-12-25T05:41:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -4809,6 +4817,9 @@ import:         from AS201512
 import:         from AS204720
                 action pref=100;
                 accept AS-CDNETWORKSRU
+import:         from AS209393
+                action pref=100;
+                accept AS209393
 import:         from AS210756
                 action pref=100;
                 accept AS-EDGECENTER
@@ -4862,6 +4873,8 @@ export:         to AS201512
                 announce AS-RNDROUTESERVER
 export:         to AS204720
                 announce AS-RNDROUTESERVER
+export:         to AS209393
+                announce AS-RNDROUTESERVER
 export:         to AS210756
                 announce AS-RNDROUTESERVER
 remarks:        * -------------------------------------------------------------
@@ -4882,11 +4895,10 @@ remarks:        Please visit http://www.ix.ru/eng/rnd/routeserver.html
 remarks:        for more information on the RND-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
-notify:         noc-ip@msk-ix.ru
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RUIX-MNT
 created:        2008-10-27T08:45:37Z
-last-modified:  2026-07-21T14:37:40Z
+last-modified:  2026-12-25T09:56:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
