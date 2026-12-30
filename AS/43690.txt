@@ -117,6 +117,9 @@ import:         from AS34879
 import:         from AS35000
                 action pref=100;
                 accept AS-PROMETEY AS-PROMETEY-V6
+import:         from AS35278
+                action pref=100;
+                accept AS35278
 import:         from AS35807
                 action pref=100;
                 accept AS-SKYNET-SPB
@@ -359,6 +362,8 @@ export:         to AS34879
                 announce AS-SPBROUTESERVER
 export:         to AS35000
                 announce AS-SPBROUTESERVER
+export:         to AS35278
+                announce AS-SPBROUTESERVER
 export:         to AS35807
                 announce AS-SPBROUTESERVER
 export:         to AS39087
@@ -482,7 +487,7 @@ export:         to AS215182
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RUIX-MNT
 created:        2007-09-13T13:39:57Z
-last-modified:  2026-12-21T14:05:00Z
+last-modified:  2026-12-28T14:05:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

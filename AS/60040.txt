@@ -7,21 +7,22 @@ remarks:        = RBS AS60040 IPv4 Routing Policy =
 remarks:        ===================================
 remarks:
 remarks:        ==== UPSTREAMS ====================
-export:         to AS3216 announce AS60040
-default:        to AS3216 action pref=200;
 export:         to AS60544 announce AS60040
-import:         from AS3216 action pref=200; accept ANY
+export:         to AS3216 announce AS60040
+default:        to AS3216 action pref=100;
 import:         from AS60544 accept ANY
+import:         from AS3216 action pref=100; accept ANY
 remarks:
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
+member-of:      AS60544:AS-RBS
 member-of:      AS-LRBS1
 remarks:        194.226.174.0/24
 status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RBS-MNT
 created:        2014-06-18T12:52:01Z
-last-modified:  2026-02-17T10:07:30Z
+last-modified:  2026-12-28T15:32:05Z
 source:         RIPE
 sponsoring-org: ORG-RRIf1-RIPE
 remarks:        ****************************

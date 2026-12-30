@@ -1465,6 +1465,8 @@ members:        AS215182:AS-AVELACOM-BUSINESS
 members:        AS215248:AS-BASTIAANBRINK
                 # from AS216334:
 members:        AS216334
+                # from AS218363:
+members:        AS218363
                 # from AS266925:
 members:        AS-UPIX
 tech-c:         DUMY-RIPE
@@ -1490,7 +1492,7 @@ remarks:        for more information on the MSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
 created:        2002-09-10T12:09:58Z
-last-modified:  2026-12-24T13:39:01Z
+last-modified:  2026-12-28T16:45:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -2020,6 +2022,8 @@ members:        AS-NREGION
 members:        AS-NGENIX-SPB
                 # from AS35000:
 members:        AS-PROMETEY, AS-PROMETEY-V6
+                # from AS35278:
+members:        AS35278
                 # from AS35807:
 members:        AS-SKYNET-SPB
                 # from AS39087:
@@ -2163,7 +2167,7 @@ admin-c:        DUMY-RIPE
 mnt-by:         AS3316-MNT
 mnt-by:         RUIX-MNT
 created:        2007-10-10T18:03:25Z
-last-modified:  2026-12-21T14:05:00Z
+last-modified:  2026-12-28T14:05:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -3896,6 +3900,9 @@ import:         from AS34879
 import:         from AS35000
                 action pref=100;
                 accept AS-PROMETEY AS-PROMETEY-V6
+import:         from AS35278
+                action pref=100;
+                accept AS35278
 import:         from AS35807
                 action pref=100;
                 accept AS-SKYNET-SPB
@@ -4138,6 +4145,8 @@ export:         to AS34879
                 announce AS-SPBROUTESERVER
 export:         to AS35000
                 announce AS-SPBROUTESERVER
+export:         to AS35278
+                announce AS-SPBROUTESERVER
 export:         to AS35807
                 announce AS-SPBROUTESERVER
 export:         to AS39087
@@ -4261,7 +4270,7 @@ export:         to AS215182
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         RUIX-MNT
 created:        2007-09-13T13:39:57Z
-last-modified:  2026-12-21T14:05:00Z
+last-modified:  2026-12-28T14:05:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -7019,6 +7028,9 @@ import:         from AS215248
 import:         from AS216334
                 action pref=100;
                 accept AS216334
+import:         from AS218363
+                action pref=100;
+                accept AS218363
 import:         from AS266925
                 action pref=100;
                 accept AS-UPIX
@@ -8114,10 +8126,12 @@ export:         to AS215248
                 announce AS-MSKROUTESERVER
 export:         to AS216334
                 announce AS-MSKROUTESERVER
+export:         to AS218363
+                announce AS-MSKROUTESERVER
 export:         to AS266925
                 announce AS-MSKROUTESERVER
 created:        2002-09-10T12:10:00Z
-last-modified:  2026-12-24T13:39:01Z
+last-modified:  2026-12-28T16:45:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
