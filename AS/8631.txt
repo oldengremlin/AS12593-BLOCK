@@ -704,6 +704,9 @@ import:         from AS44096
 import:         from AS44128
                 action pref=100;
                 accept AS-INTERNET-PRO-EKT-IX
+import:         from AS44300
+                action pref=100;
+                accept AS44300
 import:         from AS44347
                 action pref=100;
                 accept AS44347
@@ -2121,6 +2124,8 @@ export:         to AS44096
                 announce AS-MSKROUTESERVER
 export:         to AS44128
                 announce AS-MSKROUTESERVER
+export:         to AS44300
+                announce AS-MSKROUTESERVER
 export:         to AS44347
                 announce AS-MSKROUTESERVER
 export:         to AS44386
@@ -2764,7 +2769,7 @@ export:         to AS218363
 export:         to AS266925
                 announce AS-MSKROUTESERVER
 created:        2002-09-10T12:10:00Z
-last-modified:  2026-12-28T16:45:01Z
+last-modified:  2026-12-29T13:40:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

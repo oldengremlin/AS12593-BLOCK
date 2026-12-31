@@ -827,6 +827,8 @@ members:        AS-LENTEL
 members:        AS-BFT
                 # from AS44128:
 members:        AS-INTERNET-PRO-EKT-IX
+                # from AS44300:
+members:        AS44300
                 # from AS44347:
 members:        AS44347
                 # from AS44386:
@@ -1492,7 +1494,7 @@ remarks:        for more information on the MSK-IX Route Servers
 remarks:        and for more filtering options.
 remarks:        * -------------------------------------------------------------
 created:        2002-09-10T12:09:58Z
-last-modified:  2026-12-28T16:45:01Z
+last-modified:  2026-12-29T13:40:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
@@ -6071,6 +6073,9 @@ import:         from AS44096
 import:         from AS44128
                 action pref=100;
                 accept AS-INTERNET-PRO-EKT-IX
+import:         from AS44300
+                action pref=100;
+                accept AS44300
 import:         from AS44347
                 action pref=100;
                 accept AS44347
@@ -7488,6 +7493,8 @@ export:         to AS44096
                 announce AS-MSKROUTESERVER
 export:         to AS44128
                 announce AS-MSKROUTESERVER
+export:         to AS44300
+                announce AS-MSKROUTESERVER
 export:         to AS44347
                 announce AS-MSKROUTESERVER
 export:         to AS44386
@@ -8131,7 +8138,7 @@ export:         to AS218363
 export:         to AS266925
                 announce AS-MSKROUTESERVER
 created:        2002-09-10T12:10:00Z
-last-modified:  2026-12-28T16:45:01Z
+last-modified:  2026-12-29T13:40:00Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
