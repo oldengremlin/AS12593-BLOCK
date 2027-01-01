@@ -1837,6 +1837,8 @@ remarks:
 remarks:
 remarks:        Full-transit customers
 remarks:        ++
+import:         from AS21143 action pref=100; accept AS21143
+export:         to AS21143 announce ANY
 import:         from AS206760 action pref=100; accept AS206760
 export:         to AS206760 announce {0.0.0.0/0}
 import:         from AS59840 action pref=100; accept AS59840
@@ -1899,7 +1901,7 @@ import:         from AS199668 action pref=100; accept AS199668:AS-BUREAU1440
 export:         to AS199668 announce ANY
 import:         from AS61400 action pref=100; accept AS61400
 export:         to AS61400 announce ANY
-import:         from AS41465 action pref=100; accept AS41465
+import:         from AS41465 action pref=100; accept AS41465:AS-CUSTOMERS
 export:         to AS41465 announce ANY
 import:         from AS205711 action pref=100; accept AS205711
 export:         to AS205711 announce ANY
@@ -2728,6 +2730,8 @@ import:         from AS207353 action pref=100; accept AS207353
 export:         to AS207353 announce ANY
 mp-import:      from AS207353 action pref=100; accept AS207353
 mp-export:      to AS207353 announce AS-SOVAM-V6
+import:         from AS197529 action pref=100; accept AS197529
+export:         to AS197529 announce ANY
 import:         from AS50340 action pref=100; accept AS-SELECTEL-MSK
 export:         to AS50340 announce AS-SOVAM
 mp-import:      from AS50340 action pref=100; accept AS-SELECTEL-MSK
@@ -6175,7 +6179,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         AS3216-MNT
 created:        2002-09-03T14:49:17Z
-last-modified:  2026-12-27T14:54:29Z
+last-modified:  2026-12-30T10:51:55Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED

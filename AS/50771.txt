@@ -6,6 +6,7 @@ import:         from AS12714 action pref=100; accept ANY
 import:         from AS197120 action pref=100; accept ANY
 import:         from AS50600 action pref=100; accept ANY
 import:         from AS35810 action pref=100; accept ANY
+import:         from AS56476 action pref=100; accept ANY
 export:         to AS197120 announce ANY
 export:         to AS50600 announce ANY
 export:         to AS20764 announce AS50771
@@ -17,6 +18,10 @@ export:         to AS12714 announce AS50600
 export:         to AS35810 announce AS50771
 export:         to AS35810 announce AS197120
 export:         to AS35810 announce AS50600
+export:         to AS56476 announce ANY
+export:         to AS20764 announce AS56476
+export:         to AS12714 announce AS56476
+export:         to AS35810 announce AS56476
 admin-c:        DUMY-RIPE
 tech-c:         DUMY-RIPE
 abuse-c:        ACRO246-RIPE
@@ -24,7 +29,7 @@ status:         ASSIGNED
 mnt-by:         RIPE-NCC-END-MNT
 mnt-by:         MNT-TTK-Ltd
 created:        2010-03-22T15:02:51Z
-last-modified:  2021-01-30T07:31:54Z
+last-modified:  2026-12-30T19:40:01Z
 source:         RIPE
 sponsoring-org: ORG-CS216-RIPE
 remarks:        ****************************
