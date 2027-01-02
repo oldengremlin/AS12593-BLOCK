@@ -1343,6 +1343,9 @@ import:         from AS138915
 import:         from AS139901
                 action pref=100;
                 accept AS-DTLIIG-139901
+import:         from AS154320
+                action pref=100;
+                accept AS154320:AS-ARRIGA-CDN
 import:         from AS196695
                 action pref=100;
                 accept AS-NETONERUS
@@ -2553,6 +2556,8 @@ export:         to AS138915
                 announce AS-MSKROUTESERVER
 export:         to AS139901
                 announce AS-MSKROUTESERVER
+export:         to AS154320
+                announce AS-MSKROUTESERVER
 export:         to AS196695
                 announce AS-MSKROUTESERVER
 export:         to AS196742
@@ -2774,7 +2779,7 @@ export:         to AS218363
 export:         to AS266925
                 announce AS-MSKROUTESERVER
 created:        2002-09-10T12:10:00Z
-last-modified:  2026-12-30T13:42:00Z
+last-modified:  2026-12-31T09:41:01Z
 source:         RIPE
 remarks:        ****************************
 remarks:        * THIS OBJECT IS MODIFIED
